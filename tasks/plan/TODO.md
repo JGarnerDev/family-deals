@@ -14,7 +14,7 @@ Plan: [`PLAN.md`](PLAN.md). Wireframes: [`wireframes.html`](wireframes.html).
 - [ ] Store coordinates (nearest branch to Sherbrooke metro) for the distance column
 - [ ] Check Walmart and Amazon free-shipping thresholds ($35 from memory)
 - [ ] Hand-enter Costco and Amazon prices in `prices/regular.csv`
-- [ ] P2 App v1: four screens, PWA, `npm run deploy` to GitHub Pages
+- [ ] P2 App v1: four screens, PWA and `npm run deploy` built; left: first deploy, enable Pages, install on both phones
 - [ ] P3 GitHub Action daily refresh of `deals.json`, stale warning in app
 - [ ] P4 More items, stock-up thresholds, price history
 - [ ] Costco membership unknown (shown tagged meanwhile); ask Laura and Joe

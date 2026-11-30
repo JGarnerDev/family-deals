@@ -28,6 +28,7 @@ Notes in `stores/`: ids are lowercase-kebab and equal the filename. Frontmatter 
 
 - **Use `uv run deals` before reading many files.** If a data question will recur, add a command for it. Commands print plain text.
 - **Deals:** `uv run deals refresh` (fetch Flipp, write `app/public/data/deals.json`; `--from DIR` reads saved responses), `uv run deals best [--size N]`. Tests: `uv run pytest`.
+- **App:** `npm run deploy` builds and pushes `dist/` to the `gh-pages` branch (GitHub Pages, `https://jgarnerdev.github.io/family-deals/`). Only when Jeff says so. Run `npm test` and `npx vitest` from an uppercase `C:/` cwd: from `c:/` or `/c/` Vitest loads twice and fails with "failed to find the current suite".
 - **Long-running processes go through `node scripts/run.ts`:** `up <server>` starts a dev server or reuses the running one, `job <name> -- <args>` runs a long job unless it's already running, `list` shows what's running, `stop <name>` stops one. A hook blocks direct starts and, when the session ends, stops the servers it started (`up <server> --keep` survives). A new server or job goes in `scripts/run.json` with a fixed port and a guard pattern; test with `node --test scripts/run.test.ts`.
 - **An app starts with `npm run app`:** its server is named `app` in `run.json`, and `package.json` has `"app": "node scripts/run.ts up app"` as the only start script (no `dev`, `preview` or `start`). The server's `command` calls vite directly, never an npm script that comes back to `run.ts`; the guard blocks `npx vite` with `use: "npm run app"`.
 
@@ -60,6 +61,7 @@ The pre-commit hook formats staged code (Prettier, `ruff format`) and lints it (
 - `vitest(no-conditional-expect)`, `vitest(expect-expect)`: filter first, assert the filtered list is non-empty, then assert each item. No `expect` inside `if`.
 - `eslint(no-unused-vars)`: delete unused imports, helpers and fixtures. Git keeps the history.
 - `eslint(no-control-regex)`: placeholder sentinels use Private Use characters (`\uE000`–`\uF8FF`), not control characters.
+- `unicorn(no-thenable)`: never name an object key `then` (it makes the object awaitable); use `since`, `after` or similar.
 
 ## Git
 

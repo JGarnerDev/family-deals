@@ -45,6 +45,7 @@ class Store:
     lat: float | None
     lon: float | None
     free_shipping_over: float | None
+    website: str | None
 
 
 def suggest_sizes(*, due_date: dt.date, today: dt.date) -> tuple[str, ...]:
@@ -110,6 +111,7 @@ def load_stores(folder: Path = ROOT / "stores") -> dict[str, Store]:
             lat=fm.get("lat"),
             lon=fm.get("lon"),
             free_shipping_over=fm.get("free_shipping_over"),
+            website=fm.get("website"),
         )
     return stores
 

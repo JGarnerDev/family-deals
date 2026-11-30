@@ -67,7 +67,18 @@ def cmd_refresh(args) -> int:
     profile = load_profile()
     data = {
         "updated_at": dt.datetime.now().astimezone().isoformat(timespec="seconds"),
+        "due_date": profile.due_date.isoformat(),
         "sizes": list(profile.sizes_on(args.today)),
+        "stores": {
+            s.id: {
+                "name": s.name,
+                "channels": list(s.channels),
+                "members_only": s.members_only,
+                "website": s.website,
+                "free_shipping_over": s.free_shipping_over,
+            }
+            for s in load_stores().values()
+        },
         "offers": [o.to_json() for o in offers],
     }
     DEALS_JSON.parent.mkdir(parents=True, exist_ok=True)

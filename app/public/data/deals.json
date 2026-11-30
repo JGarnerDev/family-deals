@@ -1,11 +1,152 @@
 {
- "updated_at": "2026-11-30T00:00:01-05:00",
+ "updated_at": "2026-11-30T00:08:20-05:00",
+ "due_date": "2026-12-25",
  "sizes": [
   "N",
   "1"
  ],
+ "stores": {
+  "amazon": {
+   "name": "Amazon.ca",
+   "channels": [
+    "online"
+   ],
+   "members_only": false,
+   "website": "https://www.amazon.ca",
+   "free_shipping_over": 35
+  },
+  "brunet": {
+   "name": "Brunet",
+   "channels": [
+    "store"
+   ],
+   "members_only": false,
+   "website": "https://www.brunet.ca",
+   "free_shipping_over": null
+  },
+  "costco": {
+   "name": "Costco",
+   "channels": [
+    "store",
+    "online"
+   ],
+   "members_only": true,
+   "website": "https://www.costco.ca",
+   "free_shipping_over": null
+  },
+  "familiprix": {
+   "name": "Familiprix",
+   "channels": [
+    "store"
+   ],
+   "members_only": false,
+   "website": "https://www.familiprix.com",
+   "free_shipping_over": null
+  },
+  "healthy-planet": {
+   "name": "Healthy Planet",
+   "channels": [
+    "online"
+   ],
+   "members_only": false,
+   "website": "https://www.healthyplanetcanada.com",
+   "free_shipping_over": null
+  },
+  "jean-coutu": {
+   "name": "Jean Coutu",
+   "channels": [
+    "store"
+   ],
+   "members_only": false,
+   "website": "https://www.jeancoutu.com",
+   "free_shipping_over": null
+  },
+  "london-drugs": {
+   "name": "London Drugs",
+   "channels": [
+    "online"
+   ],
+   "members_only": false,
+   "website": "https://www.londondrugs.com",
+   "free_shipping_over": null
+  },
+  "maxi": {
+   "name": "Maxi",
+   "channels": [
+    "store"
+   ],
+   "members_only": false,
+   "website": "https://www.maxi.ca",
+   "free_shipping_over": null
+  },
+  "pharmaprix": {
+   "name": "Pharmaprix",
+   "channels": [
+    "store"
+   ],
+   "members_only": false,
+   "website": "https://www1.pharmaprix.ca",
+   "free_shipping_over": null
+  },
+  "proxim": {
+   "name": "Proxim",
+   "channels": [
+    "store"
+   ],
+   "members_only": false,
+   "website": "https://www.proxim.ca",
+   "free_shipping_over": null
+  },
+  "staples": {
+   "name": "Staples",
+   "channels": [
+    "online"
+   ],
+   "members_only": false,
+   "website": "https://www.staples.ca",
+   "free_shipping_over": null
+  },
+  "super-c": {
+   "name": "Super C",
+   "channels": [
+    "store"
+   ],
+   "members_only": false,
+   "website": "https://www.superc.ca",
+   "free_shipping_over": null
+  },
+  "uniprix": {
+   "name": "Uniprix",
+   "channels": [
+    "store"
+   ],
+   "members_only": false,
+   "website": "https://www.uniprix.com",
+   "free_shipping_over": null
+  },
+  "walmart": {
+   "name": "Walmart",
+   "channels": [
+    "store",
+    "online"
+   ],
+   "members_only": false,
+   "website": "https://www.walmart.ca",
+   "free_shipping_over": 35
+  },
+  "well-ca": {
+   "name": "Well.ca",
+   "channels": [
+    "online"
+   ],
+   "members_only": false,
+   "website": "https://well.ca",
+   "free_shipping_over": null
+  }
+ },
  "offers": [
   {
+   "id": "54a7f6180f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -27,6 +168,7 @@
    "flags": []
   },
   {
+   "id": "ecff04882a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -48,6 +190,7 @@
    "flags": []
   },
   {
+   "id": "2f7f06e023",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -69,6 +212,7 @@
    "flags": []
   },
   {
+   "id": "42c9e0abd7",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -90,6 +234,7 @@
    "flags": []
   },
   {
+   "id": "db9d271c66",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -111,6 +256,7 @@
    "flags": []
   },
   {
+   "id": "2f1ca019cd",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -132,6 +278,7 @@
    "flags": []
   },
   {
+   "id": "9d47049857",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -153,6 +300,7 @@
    "flags": []
   },
   {
+   "id": "4f81814cc7",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -174,6 +322,7 @@
    "flags": []
   },
   {
+   "id": "5e205ff570",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -195,6 +344,7 @@
    "flags": []
   },
   {
+   "id": "46a9336c3a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -216,6 +366,7 @@
    "flags": []
   },
   {
+   "id": "3a87198a94",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -237,6 +388,7 @@
    "flags": []
   },
   {
+   "id": "3ce3e7b90d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -258,6 +410,7 @@
    "flags": []
   },
   {
+   "id": "000f2269a2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -279,6 +432,7 @@
    "flags": []
   },
   {
+   "id": "69d2f711bc",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -300,6 +454,7 @@
    "flags": []
   },
   {
+   "id": "afb71d0ee8",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -321,6 +476,7 @@
    "flags": []
   },
   {
+   "id": "de8159d3f5",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -342,6 +498,7 @@
    "flags": []
   },
   {
+   "id": "eb3c6c45c4",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -363,6 +520,7 @@
    "flags": []
   },
   {
+   "id": "bee97bf6e2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -384,6 +542,7 @@
    "flags": []
   },
   {
+   "id": "83a83c360e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -405,6 +564,7 @@
    "flags": []
   },
   {
+   "id": "187ca26f7a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -426,6 +586,7 @@
    "flags": []
   },
   {
+   "id": "5d13c86fc1",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -447,6 +608,7 @@
    "flags": []
   },
   {
+   "id": "8bb99811f0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -468,6 +630,7 @@
    "flags": []
   },
   {
+   "id": "d5ec6ada59",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -489,6 +652,7 @@
    "flags": []
   },
   {
+   "id": "4ec73a4e7e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -510,6 +674,7 @@
    "flags": []
   },
   {
+   "id": "80e9684642",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -531,6 +696,7 @@
    "flags": []
   },
   {
+   "id": "830bac2a67",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -552,6 +718,7 @@
    "flags": []
   },
   {
+   "id": "e75acf4194",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -573,6 +740,7 @@
    "flags": []
   },
   {
+   "id": "dca6469f75",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -594,6 +762,7 @@
    "flags": []
   },
   {
+   "id": "42b4e353f8",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -615,6 +784,7 @@
    "flags": []
   },
   {
+   "id": "c071dde194",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -636,6 +806,7 @@
    "flags": []
   },
   {
+   "id": "858bad40a2",
    "source": "flyer",
    "store_id": "familiprix",
    "merchant": "Familiprix",
@@ -657,6 +828,7 @@
    "flags": []
   },
   {
+   "id": "5594b0aa21",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -678,6 +850,7 @@
    "flags": []
   },
   {
+   "id": "941b9160bf",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -699,6 +872,7 @@
    "flags": []
   },
   {
+   "id": "0055a27a69",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -720,6 +894,7 @@
    "flags": []
   },
   {
+   "id": "85f656387c",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -741,6 +916,7 @@
    "flags": []
   },
   {
+   "id": "110b16e62b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -762,6 +938,7 @@
    "flags": []
   },
   {
+   "id": "9f44d20010",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -783,6 +960,7 @@
    "flags": []
   },
   {
+   "id": "2c6f7ff900",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -804,6 +982,7 @@
    "flags": []
   },
   {
+   "id": "dd5b5f4ad2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -825,6 +1004,7 @@
    "flags": []
   },
   {
+   "id": "4a0d5741d7",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -846,6 +1026,7 @@
    "flags": []
   },
   {
+   "id": "52f6c2d34c",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -867,6 +1048,7 @@
    "flags": []
   },
   {
+   "id": "c0f5ea7811",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -888,6 +1070,7 @@
    "flags": []
   },
   {
+   "id": "a561246f1e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -909,6 +1092,7 @@
    "flags": []
   },
   {
+   "id": "607c58218a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -930,6 +1114,7 @@
    "flags": []
   },
   {
+   "id": "d938e81c39",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -951,6 +1136,7 @@
    "flags": []
   },
   {
+   "id": "323886e63d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -972,6 +1158,7 @@
    "flags": []
   },
   {
+   "id": "f89b74e4c1",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -993,6 +1180,7 @@
    "flags": []
   },
   {
+   "id": "783c3781ed",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1014,6 +1202,7 @@
    "flags": []
   },
   {
+   "id": "8646c2e2a6",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1035,6 +1224,7 @@
    "flags": []
   },
   {
+   "id": "753291ccbd",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1056,6 +1246,7 @@
    "flags": []
   },
   {
+   "id": "a0b75e8a44",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1077,6 +1268,7 @@
    "flags": []
   },
   {
+   "id": "afbc618a1d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1098,6 +1290,7 @@
    "flags": []
   },
   {
+   "id": "c83987f344",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1119,6 +1312,7 @@
    "flags": []
   },
   {
+   "id": "d975f147c0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1140,6 +1334,7 @@
    "flags": []
   },
   {
+   "id": "d9fa196cdb",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1161,6 +1356,7 @@
    "flags": []
   },
   {
+   "id": "7fde758beb",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1182,6 +1378,7 @@
    "flags": []
   },
   {
+   "id": "40e6ccee37",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1203,6 +1400,7 @@
    "flags": []
   },
   {
+   "id": "2e1b724f3f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1224,6 +1422,7 @@
    "flags": []
   },
   {
+   "id": "c4d63c83b5",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1245,6 +1444,7 @@
    "flags": []
   },
   {
+   "id": "e019fb2b50",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1266,6 +1466,7 @@
    "flags": []
   },
   {
+   "id": "7dd9ce9008",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1287,6 +1488,7 @@
    "flags": []
   },
   {
+   "id": "1e37ce1450",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1308,6 +1510,7 @@
    "flags": []
   },
   {
+   "id": "2fedfe76a5",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1329,6 +1532,7 @@
    "flags": []
   },
   {
+   "id": "382b0077c2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1350,6 +1554,7 @@
    "flags": []
   },
   {
+   "id": "f573dbf5d2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1371,6 +1576,7 @@
    "flags": []
   },
   {
+   "id": "68ee06cd01",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1392,6 +1598,7 @@
    "flags": []
   },
   {
+   "id": "7265736078",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1413,6 +1620,7 @@
    "flags": []
   },
   {
+   "id": "87129670fa",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1434,6 +1642,7 @@
    "flags": []
   },
   {
+   "id": "fdd172a9a2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1455,6 +1664,7 @@
    "flags": []
   },
   {
+   "id": "514008b7b8",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1476,6 +1686,7 @@
    "flags": []
   },
   {
+   "id": "441d19f7df",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1497,6 +1708,7 @@
    "flags": []
   },
   {
+   "id": "e2ba2d8191",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1518,6 +1730,7 @@
    "flags": []
   },
   {
+   "id": "f2ea287f82",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1539,6 +1752,7 @@
    "flags": []
   },
   {
+   "id": "5213c0868f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1560,6 +1774,7 @@
    "flags": []
   },
   {
+   "id": "718198aaed",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1581,6 +1796,7 @@
    "flags": []
   },
   {
+   "id": "050ae8bd99",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1602,6 +1818,7 @@
    "flags": []
   },
   {
+   "id": "6dee4bd3e1",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1623,6 +1840,7 @@
    "flags": []
   },
   {
+   "id": "8dd62f2132",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1644,6 +1862,7 @@
    "flags": []
   },
   {
+   "id": "f9473cc13b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1665,6 +1884,7 @@
    "flags": []
   },
   {
+   "id": "75bcfc8b62",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1686,6 +1906,7 @@
    "flags": []
   },
   {
+   "id": "636e2aa675",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1707,6 +1928,7 @@
    "flags": []
   },
   {
+   "id": "5d65f3c7a8",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1728,6 +1950,7 @@
    "flags": []
   },
   {
+   "id": "88c044361b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1749,6 +1972,7 @@
    "flags": []
   },
   {
+   "id": "8fab22f54e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1770,6 +1994,7 @@
    "flags": []
   },
   {
+   "id": "6b97761459",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1791,6 +2016,7 @@
    "flags": []
   },
   {
+   "id": "29de08d42f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1812,6 +2038,7 @@
    "flags": []
   },
   {
+   "id": "c7af83da46",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1833,6 +2060,7 @@
    "flags": []
   },
   {
+   "id": "7bbf94ce48",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1854,6 +2082,7 @@
    "flags": []
   },
   {
+   "id": "a2e5fa9365",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1875,6 +2104,7 @@
    "flags": []
   },
   {
+   "id": "8891d5bab5",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1896,6 +2126,7 @@
    "flags": []
   },
   {
+   "id": "99f8771ad3",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1917,6 +2148,7 @@
    "flags": []
   },
   {
+   "id": "6190486c87",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1938,6 +2170,7 @@
    "flags": []
   },
   {
+   "id": "aeed35efb7",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1959,6 +2192,7 @@
    "flags": []
   },
   {
+   "id": "ac9dcdfc4b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1980,6 +2214,7 @@
    "flags": []
   },
   {
+   "id": "b41da28ab1",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2001,6 +2236,7 @@
    "flags": []
   },
   {
+   "id": "9c6b2402b4",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2022,6 +2258,7 @@
    "flags": []
   },
   {
+   "id": "0b6c0309dc",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2043,6 +2280,7 @@
    "flags": []
   },
   {
+   "id": "21925c467d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2064,6 +2302,7 @@
    "flags": []
   },
   {
+   "id": "3ae37b338b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2085,6 +2324,7 @@
    "flags": []
   },
   {
+   "id": "aa6bc22601",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2106,6 +2346,7 @@
    "flags": []
   },
   {
+   "id": "4958361a42",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2127,6 +2368,7 @@
    "flags": []
   },
   {
+   "id": "c0366cb3af",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2148,6 +2390,7 @@
    "flags": []
   },
   {
+   "id": "c07be63c3e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2169,6 +2412,7 @@
    "flags": []
   },
   {
+   "id": "3f6ebbc30e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2190,6 +2434,7 @@
    "flags": []
   },
   {
+   "id": "95ceaf0aad",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2211,6 +2456,7 @@
    "flags": []
   },
   {
+   "id": "337ae60d3b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2232,6 +2478,7 @@
    "flags": []
   },
   {
+   "id": "c4a35b40e8",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2253,6 +2500,7 @@
    "flags": []
   },
   {
+   "id": "bbc4bea112",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2274,6 +2522,7 @@
    "flags": []
   },
   {
+   "id": "378c594040",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2295,6 +2544,7 @@
    "flags": []
   },
   {
+   "id": "8b27622c76",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2316,6 +2566,7 @@
    "flags": []
   },
   {
+   "id": "32c50eb0a5",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2337,6 +2588,7 @@
    "flags": []
   },
   {
+   "id": "3032f9773b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2358,6 +2610,7 @@
    "flags": []
   },
   {
+   "id": "3266e46a06",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2379,6 +2632,7 @@
    "flags": []
   },
   {
+   "id": "8a9f8d1af5",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2400,6 +2654,7 @@
    "flags": []
   },
   {
+   "id": "19ad37a8ef",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2421,6 +2676,7 @@
    "flags": []
   },
   {
+   "id": "57b02ccc92",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2442,6 +2698,7 @@
    "flags": []
   },
   {
+   "id": "f8cbf5b062",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2463,6 +2720,7 @@
    "flags": []
   },
   {
+   "id": "52f3c65043",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2484,6 +2742,7 @@
    "flags": []
   },
   {
+   "id": "86df6fd1e8",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2505,6 +2764,7 @@
    "flags": []
   },
   {
+   "id": "f6735fa286",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2526,6 +2786,7 @@
    "flags": []
   },
   {
+   "id": "bd991d2e9a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2547,6 +2808,7 @@
    "flags": []
   },
   {
+   "id": "61d31cd67f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2568,6 +2830,7 @@
    "flags": []
   },
   {
+   "id": "cfab2c87e9",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2589,6 +2852,7 @@
    "flags": []
   },
   {
+   "id": "f77759d072",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2610,6 +2874,7 @@
    "flags": []
   },
   {
+   "id": "f769d094cc",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2631,6 +2896,7 @@
    "flags": []
   },
   {
+   "id": "56f705f9ba",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2652,6 +2918,7 @@
    "flags": []
   },
   {
+   "id": "f66fac1a4d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2673,6 +2940,7 @@
    "flags": []
   },
   {
+   "id": "40007a37c4",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2694,6 +2962,7 @@
    "flags": []
   },
   {
+   "id": "32554d4786",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2715,6 +2984,7 @@
    "flags": []
   },
   {
+   "id": "66d574c6fb",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2736,6 +3006,7 @@
    "flags": []
   },
   {
+   "id": "53db25f84a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2757,6 +3028,7 @@
    "flags": []
   },
   {
+   "id": "5dd610ae42",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2778,6 +3050,7 @@
    "flags": []
   },
   {
+   "id": "102d450a71",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2799,6 +3072,7 @@
    "flags": []
   },
   {
+   "id": "0210812042",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2820,6 +3094,7 @@
    "flags": []
   },
   {
+   "id": "5490105b91",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2841,6 +3116,7 @@
    "flags": []
   },
   {
+   "id": "2b3ecb3e30",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2862,6 +3138,7 @@
    "flags": []
   },
   {
+   "id": "9ab0c19aee",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2883,6 +3160,7 @@
    "flags": []
   },
   {
+   "id": "63f59e3fbc",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2904,6 +3182,7 @@
    "flags": []
   },
   {
+   "id": "9d3deba37d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2925,6 +3204,7 @@
    "flags": []
   },
   {
+   "id": "400e251ec5",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2946,6 +3226,7 @@
    "flags": []
   },
   {
+   "id": "cc0fcb677f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2967,6 +3248,7 @@
    "flags": []
   },
   {
+   "id": "c11b27a126",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2988,6 +3270,7 @@
    "flags": []
   },
   {
+   "id": "a2832578e9",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3009,6 +3292,7 @@
    "flags": []
   },
   {
+   "id": "fe9c1d39a0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3030,6 +3314,7 @@
    "flags": []
   },
   {
+   "id": "ebdf5478ee",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3051,6 +3336,7 @@
    "flags": []
   },
   {
+   "id": "96b5fbe2b2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3072,6 +3358,7 @@
    "flags": []
   },
   {
+   "id": "a61dc1381f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3093,6 +3380,7 @@
    "flags": []
   },
   {
+   "id": "d2b399a9b9",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3114,6 +3402,7 @@
    "flags": []
   },
   {
+   "id": "99ea6f88da",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3135,6 +3424,7 @@
    "flags": []
   },
   {
+   "id": "0dc4c1a155",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3156,6 +3446,7 @@
    "flags": []
   },
   {
+   "id": "f8d5248660",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3177,6 +3468,7 @@
    "flags": []
   },
   {
+   "id": "9a818bddf4",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3198,6 +3490,7 @@
    "flags": []
   },
   {
+   "id": "19fe3c67fe",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3219,6 +3512,7 @@
    "flags": []
   },
   {
+   "id": "c366253ad6",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3240,6 +3534,7 @@
    "flags": []
   },
   {
+   "id": "b23b9d9c82",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3261,6 +3556,7 @@
    "flags": []
   },
   {
+   "id": "d1f70f8276",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3282,6 +3578,7 @@
    "flags": []
   },
   {
+   "id": "ed07e3647f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3303,6 +3600,7 @@
    "flags": []
   },
   {
+   "id": "c329cd79bf",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3324,6 +3622,7 @@
    "flags": []
   },
   {
+   "id": "4451ea62d7",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3345,6 +3644,7 @@
    "flags": []
   },
   {
+   "id": "1805929f4e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3366,6 +3666,7 @@
    "flags": []
   },
   {
+   "id": "84e5fb00c0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3387,6 +3688,7 @@
    "flags": []
   },
   {
+   "id": "a1b894bd58",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3408,6 +3710,7 @@
    "flags": []
   },
   {
+   "id": "ece449f271",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3429,6 +3732,7 @@
    "flags": []
   },
   {
+   "id": "bd93d2007b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3450,6 +3754,7 @@
    "flags": []
   },
   {
+   "id": "1a32c6734e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3471,6 +3776,7 @@
    "flags": []
   },
   {
+   "id": "2f437cbed9",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3492,6 +3798,7 @@
    "flags": []
   },
   {
+   "id": "88c77d5fc9",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3513,6 +3820,7 @@
    "flags": []
   },
   {
+   "id": "3418dcaa0c",
    "source": "online",
    "store_id": "staples",
    "merchant": "Staples",
@@ -3534,6 +3842,7 @@
    "flags": []
   },
   {
+   "id": "283a3dd129",
    "source": "online",
    "store_id": "staples",
    "merchant": "Staples",
@@ -3555,6 +3864,7 @@
    "flags": []
   },
   {
+   "id": "99c349b5ca",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3583,6 +3893,7 @@
    ]
   },
   {
+   "id": "865bee91fa",
    "source": "flyer",
    "store_id": "maxi",
    "merchant": "Maxi",
@@ -3614,6 +3925,7 @@
    ]
   },
   {
+   "id": "093f1c6b7e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3643,6 +3955,7 @@
    ]
   },
   {
+   "id": "53bcf24559",
    "source": "flyer",
    "store_id": "brunet",
    "merchant": "Brunet",
@@ -3665,6 +3978,7 @@
    ]
   },
   {
+   "id": "742b0eb5b4",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -3687,6 +4001,7 @@
    ]
   },
   {
+   "id": "5d77affa44",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -3709,6 +4024,7 @@
    ]
   },
   {
+   "id": "730b6aeaba",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -3731,6 +4047,7 @@
    ]
   },
   {
+   "id": "42f5e4785e",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -3755,6 +4072,7 @@
    ]
   },
   {
+   "id": "835bbdb54b",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -3778,6 +4096,7 @@
    ]
   },
   {
+   "id": "d728b05f1d",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -3801,6 +4120,7 @@
    ]
   },
   {
+   "id": "7a30317201",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -3824,6 +4144,7 @@
    ]
   },
   {
+   "id": "db7af0bdca",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3853,6 +4174,7 @@
    ]
   },
   {
+   "id": "ee7130bd46",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -3876,6 +4198,7 @@
    ]
   },
   {
+   "id": "01072fc819",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -3899,6 +4222,7 @@
    ]
   },
   {
+   "id": "276cd44018",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -3922,6 +4246,7 @@
    ]
   },
   {
+   "id": "2e64063448",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -3944,6 +4269,7 @@
    ]
   },
   {
+   "id": "1de3695f8a",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -3966,6 +4292,7 @@
    ]
   },
   {
+   "id": "9c8b3f1e26",
    "source": "flyer",
    "store_id": "jean-coutu",
    "merchant": "Jean Coutu",
@@ -3988,6 +4315,7 @@
    ]
   },
   {
+   "id": "2418bbe9ca",
    "source": "flyer",
    "store_id": "brunet",
    "merchant": "Brunet",
@@ -4010,6 +4338,7 @@
    ]
   },
   {
+   "id": "f4b080de5f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4033,6 +4362,7 @@
    ]
   },
   {
+   "id": "203ed2f0ae",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4056,6 +4386,7 @@
    ]
   },
   {
+   "id": "fbf3fe7004",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4078,6 +4409,7 @@
    ]
   },
   {
+   "id": "29d400da33",
    "source": "flyer",
    "store_id": "super-c",
    "merchant": "Super C",
@@ -4100,6 +4432,7 @@
    ]
   },
   {
+   "id": "19e1b67d57",
    "source": "flyer",
    "store_id": "pharmaprix",
    "merchant": "Pharmaprix",
@@ -4122,6 +4455,7 @@
    ]
   },
   {
+   "id": "b2b559cd4b",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -4145,6 +4479,7 @@
    ]
   },
   {
+   "id": "5d491d87e5",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -4168,6 +4503,7 @@
    ]
   },
   {
+   "id": "0b8241d222",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -4191,6 +4527,7 @@
    ]
   },
   {
+   "id": "f435bd66e7",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -4213,6 +4550,7 @@
    ]
   },
   {
+   "id": "88739fb4e5",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -4235,6 +4573,7 @@
    ]
   },
   {
+   "id": "105e4c68d2",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -4257,6 +4596,7 @@
    ]
   },
   {
+   "id": "8b8f84e87c",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4280,6 +4620,7 @@
    ]
   },
   {
+   "id": "a3ab0c3f8f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4303,6 +4644,7 @@
    ]
   },
   {
+   "id": "87133e4700",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4326,6 +4668,7 @@
    ]
   },
   {
+   "id": "6456dd7694",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4349,6 +4692,7 @@
    ]
   },
   {
+   "id": "6dca58fda0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4372,6 +4716,7 @@
    ]
   },
   {
+   "id": "4b4c4c5b1b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4395,6 +4740,7 @@
    ]
   },
   {
+   "id": "1c1efdd978",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4418,6 +4764,7 @@
    ]
   },
   {
+   "id": "24a7595771",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4441,6 +4788,7 @@
    ]
   },
   {
+   "id": "f61951ef5c",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4464,6 +4812,7 @@
    ]
   },
   {
+   "id": "6e459468e1",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -4487,6 +4836,7 @@
    ]
   },
   {
+   "id": "ee713521e9",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -4510,6 +4860,7 @@
    ]
   },
   {
+   "id": "c6c78c2201",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -4533,6 +4884,7 @@
    ]
   },
   {
+   "id": "4b78b439ae",
    "source": "flyer",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4555,6 +4907,7 @@
    ]
   },
   {
+   "id": "8df94654e4",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4578,6 +4931,7 @@
    ]
   },
   {
+   "id": "cd7fbd2f0e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4601,6 +4955,7 @@
    ]
   },
   {
+   "id": "1395921d1b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4624,6 +4979,7 @@
    ]
   },
   {
+   "id": "21dbaec0a4",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4647,6 +5003,7 @@
    ]
   },
   {
+   "id": "634cf009e3",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4670,6 +5027,7 @@
    ]
   },
   {
+   "id": "cb42b275ff",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4693,6 +5051,7 @@
    ]
   },
   {
+   "id": "b2842e1f11",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4716,6 +5075,7 @@
    ]
   },
   {
+   "id": "08e5cf436b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4739,6 +5099,7 @@
    ]
   },
   {
+   "id": "73599a9859",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4762,6 +5123,7 @@
    ]
   },
   {
+   "id": "26a3c39f75",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4785,6 +5147,7 @@
    ]
   },
   {
+   "id": "50ffce22cc",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -4808,6 +5171,7 @@
    ]
   },
   {
+   "id": "680a8e91af",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -4831,6 +5195,7 @@
    ]
   },
   {
+   "id": "30eb023cf5",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -4854,6 +5219,7 @@
    ]
   },
   {
+   "id": "57b530d6e5",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -4877,6 +5243,7 @@
    ]
   },
   {
+   "id": "97736df3e5",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -4900,6 +5267,7 @@
    ]
   },
   {
+   "id": "30a004eb9e",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -4923,6 +5291,7 @@
    ]
   },
   {
+   "id": "735e26077b",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",
@@ -4946,6 +5315,7 @@
    ]
   },
   {
+   "id": "7ce89ca6f4",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4969,6 +5339,7 @@
    ]
   },
   {
+   "id": "0b4dd954ef",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4992,6 +5363,7 @@
    ]
   },
   {
+   "id": "94e985c96f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5015,6 +5387,7 @@
    ]
   },
   {
+   "id": "669d7e2fe3",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5038,6 +5411,7 @@
    ]
   },
   {
+   "id": "0251dc7a51",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5061,6 +5435,7 @@
    ]
   },
   {
+   "id": "d2948aafe2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5084,6 +5459,7 @@
    ]
   },
   {
+   "id": "4c7527a0cb",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5107,6 +5483,7 @@
    ]
   },
   {
+   "id": "ba5bcb8822",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5130,6 +5507,7 @@
    ]
   },
   {
+   "id": "2734daf24a",
    "source": "online",
    "store_id": "well-ca",
    "merchant": "Well.ca",

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 from dataclasses import asdict, dataclass
 
 from .flipp import Listing
@@ -36,8 +37,14 @@ class Offer:
     cents_max: float | None
     flags: tuple[str, ...]
 
+    @property
+    def id(self) -> str:
+        """Stable across refreshes while the store, source, name and price stay the same."""
+        key = f"{self.store_id or self.merchant}|{self.source}|{self.name}|{self.price}"
+        return hashlib.sha1(key.encode("utf-8")).hexdigest()[:10]
+
     def to_json(self) -> dict:
-        d = asdict(self)
+        d = {"id": self.id, **asdict(self)}
         d["sizes"] = list(self.sizes)
         d["flags"] = list(self.flags)
         return d

@@ -2,6 +2,14 @@
 
 Newest first. Bump rules are in `AGENTS.md` (Git, Versioning).
 
+## 0.3.0 — 2026-11-30
+
+### Added
+
+- Phone app (PWA): Best now, Deal, Compare and Setup screens, reading `deals.json`; works offline with the last prices
+- `npm run deploy` publishes the app to GitHub Pages (`gh-pages` branch)
+- `deals.json` carries offer ids, store info, due date and sizes
+
 ## 0.2.0 â€” 2026-11-30
 
 ### Added
