@@ -1,0 +1,13 @@
+# Frontmatter schema for stores/. Example to adapt: rename fields, add enums, keep type and id first
+$schema: https://json-schema.org/draft/2020-12/schema
+title: store
+type: object
+required: [type, id, name]
+additionalProperties: false
+properties:
+  type: {const: store}
+  id: {type: string, pattern: "^[a-z0-9-]+$"}
+  name: {type: string}
+  tags: {type: array, items: {type: string}}
+  related: {type: array, items: {type: string}, description: ids of related notes}
+  added: {type: string, format: date}

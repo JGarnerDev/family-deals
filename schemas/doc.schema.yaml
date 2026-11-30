@@ -1,0 +1,13 @@
+# Frontmatter schema for non-data docs (CLAUDE.md, README.md, guides). Shared shape from the hub's PREFERENCES.md
+$schema: https://json-schema.org/draft/2020-12/schema
+title: doc
+type: object
+required: [type, purpose, audience, updated]
+additionalProperties: false
+properties:
+  type: {const: doc}
+  purpose: {type: string, description: one sentence on what the doc covers and when to read it}
+  audience: {type: array, items: {enum: [claude, human]}, minItems: 1}
+  updated: {type: string, format: date}
+  see_also: {type: array, items: {type: string}, description: relative paths}
+  read_order: {type: integer, minimum: 0}

@@ -1,0 +1,931 @@
+<title>Family Deals Plan</title>
+<meta name="claude:viewport-fit-sides" content="cover" />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap"
+/>
+<style>
+  /* Layout: one reading column for the plan, then a wrapping row of phone frames for the wireframes. */
+  :root {
+    --bg: #f6f7f8;
+    --surface: #ffffff;
+    --fg: #1d2330;
+    --muted: #5d6677;
+    --line: #d6dbe3;
+    --wire: #e9edf2;
+    --accent: #2f7d76;
+    --accent-soft: #dcefec;
+    --good: #2e7d3a;
+    --warn: #a5650b;
+    --display: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
+    --body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "DM Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #12161d;
+      --surface: #1a2029;
+      --fg: #e6e9ef;
+      --muted: #9aa3b2;
+      --line: #2e3643;
+      --wire: #242b36;
+      --accent: #5cc0b5;
+      --accent-soft: #1d3634;
+      --good: #6fcf7c;
+      --warn: #e0a54a;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #12161d;
+    --surface: #1a2029;
+    --fg: #e6e9ef;
+    --muted: #9aa3b2;
+    --line: #2e3643;
+    --wire: #242b36;
+    --accent: #5cc0b5;
+    --accent-soft: #1d3634;
+    --good: #6fcf7c;
+    --warn: #e0a54a;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--body);
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding-block: 40px 64px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid;
+    gap: 48px;
+  }
+  .col {
+    max-width: 760px;
+    display: grid;
+    gap: 16px;
+    min-width: 0;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--display);
+    text-wrap: balance;
+    margin: 0;
+    line-height: 1.15;
+  }
+  h1 {
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+  p {
+    margin: 0;
+  }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .lede {
+    font-size: 1.1rem;
+    color: var(--muted);
+    max-width: 62ch;
+  }
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--wire);
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+  ul {
+    margin: 0;
+    padding-left: 1.2em;
+    display: grid;
+    gap: 6px;
+  }
+
+  .metric {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: baseline;
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+  }
+  .metric b {
+    font-family: var(--mono);
+    font-size: 1.3rem;
+    color: var(--accent);
+  }
+
+  /* pipeline */
+  .pipe {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+  }
+  .stage {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px;
+    display: grid;
+    gap: 4px;
+    align-content: start;
+    min-width: 0;
+  }
+  .stage .k {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+  }
+  .stage p {
+    font-size: 0.9rem;
+  }
+
+  /* phases */
+  .phases {
+    display: grid;
+    gap: 12px;
+  }
+  .phase {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 14px;
+    padding: 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  .phase .tag {
+    font-family: var(--mono);
+    font-weight: 500;
+    color: var(--accent);
+    font-size: 0.9rem;
+    padding-top: 2px;
+  }
+  .phase .body {
+    display: grid;
+    gap: 8px;
+    min-width: 0;
+  }
+  .phase .done {
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+  @media (max-width: 480px) {
+    .phase {
+      grid-template-columns: 1fr;
+      gap: 4px;
+    }
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.9rem;
+  }
+  th,
+  td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  tr:last-child td {
+    border-bottom: 0;
+  }
+
+  /* wireframes */
+  .phones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    justify-content: flex-start;
+  }
+  .screen {
+    display: grid;
+    gap: 10px;
+    width: 300px;
+    max-width: 100%;
+  }
+  .screen figcaption {
+    display: grid;
+    gap: 2px;
+  }
+  .screen figcaption b {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 1rem;
+  }
+  .screen figcaption span {
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+  figure {
+    margin: 0;
+  }
+  .phone {
+    border: 2px solid var(--fg);
+    border-radius: 30px;
+    padding: 12px 10px;
+    background: var(--surface);
+    display: grid;
+    gap: 8px;
+    align-content: start;
+    min-height: 560px;
+  }
+  .notch {
+    width: 80px;
+    height: 6px;
+    border-radius: 3px;
+    background: var(--line);
+    justify-self: center;
+  }
+  .bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px 6px;
+  }
+  .bar .t {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 1rem;
+  }
+  .bar .s {
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    color: var(--muted);
+  }
+  .chips {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    padding: 0 4px;
+  }
+  .chip {
+    font-size: 0.75rem;
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px dashed var(--muted);
+    color: var(--muted);
+  }
+  .chip.on {
+    border: 1px solid var(--accent);
+    background: var(--accent-soft);
+    color: var(--fg);
+  }
+  .wbox {
+    background: var(--wire);
+    border-radius: 12px;
+    padding: 10px 12px;
+    display: grid;
+    gap: 4px;
+  }
+  .wbox.hero {
+    border: 2px solid var(--accent);
+    background: var(--accent-soft);
+  }
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .brand {
+    font-weight: 700;
+    font-size: 0.92rem;
+  }
+  .small {
+    font-size: 0.74rem;
+    color: var(--muted);
+  }
+  .ppd {
+    font-family: var(--mono);
+    font-weight: 500;
+    font-size: 1.05rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .hero .ppd {
+    font-size: 1.7rem;
+    color: var(--accent);
+  }
+  .pill {
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    padding: 1px 6px;
+    border-radius: 4px;
+    border: 1px solid currentColor;
+  }
+  .pill.good {
+    color: var(--good);
+  }
+  .pill.warn {
+    color: var(--warn);
+  }
+  .img {
+    height: 90px;
+    border-radius: 10px;
+    background: repeating-linear-gradient(
+      45deg,
+      var(--wire),
+      var(--wire) 8px,
+      var(--surface) 8px,
+      var(--surface) 16px
+    );
+    border: 1px solid var(--line);
+    display: grid;
+    place-items: center;
+    font-size: 0.72rem;
+    color: var(--muted);
+  }
+  .btn {
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 9px;
+    border-radius: 10px;
+    background: var(--fg);
+    color: var(--surface);
+  }
+  .btn.ghost {
+    background: transparent;
+    color: var(--fg);
+    border: 1px solid var(--fg);
+  }
+  .tabs {
+    margin-top: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--line);
+    padding-top: 8px;
+    font-size: 0.72rem;
+    text-align: center;
+    color: var(--muted);
+  }
+  .tabs .on {
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .grid-mini {
+    display: grid;
+    grid-template-columns: 1.3fr repeat(3, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 0.72rem;
+  }
+  .grid-mini > div {
+    background: var(--surface);
+    padding: 6px 5px;
+    font-family: var(--mono);
+    font-variant-numeric: tabular-nums;
+  }
+  .grid-mini .h {
+    color: var(--muted);
+  }
+  .grid-mini .best {
+    background: var(--accent-soft);
+    font-weight: 500;
+  }
+  .grid-mini .b {
+    font-family: var(--body);
+    font-weight: 700;
+  }
+  .field {
+    display: grid;
+    gap: 3px;
+  }
+  .field .lab {
+    font-size: 0.72rem;
+    color: var(--muted);
+  }
+  .input {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 7px 9px;
+    font-size: 0.82rem;
+    background: var(--surface);
+  }
+  .toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.82rem;
+    padding: 4px 2px;
+  }
+  .sw {
+    width: 30px;
+    height: 16px;
+    border-radius: 8px;
+    background: var(--line);
+    position: relative;
+  }
+  .sw.on {
+    background: var(--accent);
+  }
+  .sw::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--surface);
+  }
+  .sw.on::after {
+    left: 16px;
+  }
+  .spark {
+    height: 44px;
+  }
+  .spark path {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2;
+  }
+  .spark line {
+    stroke: var(--line);
+    stroke-width: 1;
+  }
+  .note {
+    font-size: 0.82rem;
+    color: var(--muted);
+    border-left: 2px solid var(--line);
+    padding-left: 10px;
+  }
+</style>
+
+<div class="wrap">
+  <header class="col">
+    <span class="eyebrow">family-deals · plan · 2026-11-29</span>
+    <h1>Family Deals</h1>
+    <p class="lede">
+      A phone app for Laura and Joe that shows the cheapest diapers near them this week, ranked by
+      price per diaper. Diapers first; wipes and other items later. The baby isn't born yet, so it
+      starts with Newborn and Size 1, and their phones are Android.
+    </p>
+    <div class="metric">
+      <b>¢ / diaper</b
+      ><span
+        >is the one number everything is ranked by. A pack price means little when counts run from
+        22 to 186.</span
+      >
+    </div>
+  </header>
+
+  <section class="col">
+    <h2>How it works</h2>
+    <div class="pipe">
+      <div class="stage">
+        <span class="k">1 · Sources</span>
+        <p>
+          Flipp flyers near their postal code (Walmart, Shoppers, Jean Coutu, Costco, Pharmaprix,
+          grocers). Plus a hand-kept list of regular prices.
+        </p>
+      </div>
+      <div class="stage">
+        <span class="k">2 · Fetch</span>
+        <p>
+          <code>uv run deals refresh</code> pulls items matching diaper/couches terms. Reuses
+          Cooking's Flipp client.
+        </p>
+      </div>
+      <div class="stage">
+        <span class="k">3 · Normalize</span>
+        <p>
+          Parse brand, line, size and count. Compute ¢/diaper. Flag ranges ("select sizes, 20–40
+          ct").
+        </p>
+      </div>
+      <div class="stage">
+        <span class="k">4 · Publish</span>
+        <p>
+          Write <code>deals.json</code>, build the static app, deploy. History kept per week for
+          "usual price".
+        </p>
+      </div>
+      <div class="stage">
+        <span class="k">5 · App</span>
+        <p>
+          PWA installed from Chrome on Android. Fetches the latest <code>deals.json</code> each time
+          it opens.
+        </p>
+      </div>
+    </div>
+    <p class="note">
+      No server. Distance is measured from Sherbrooke metro station. Flyer data changes weekly (most
+      flyers run Thursday to Wednesday), so a scheduled rebuild gives the same "fresh when opened"
+      feel as live fetching. Flipp's endpoints block browser calls (CORS), so the phone can't fetch
+      flyers itself without a proxy anyway.
+    </p>
+  </section>
+
+  <section class="col">
+    <h2>Phases</h2>
+    <div class="phases">
+      <div class="phase">
+        <span class="tag">P0</span>
+        <div class="body">
+          <h3>Scaffold (done)</h3>
+          <p>
+            New folder from the hub's <code>new-project</code> starter, both halves: a
+            <code>uv</code> Python CLI and a Vite + React app with jeff-ui. Port 5178.
+          </p>
+          <p class="done">Done 2026-11-29: CLI validates, app typechecks, tests and builds.</p>
+        </div>
+      </div>
+      <div class="phase">
+        <span class="tag">P1</span>
+        <div class="body">
+          <h3>Diaper data</h3>
+          <ul>
+            <li>
+              Profile: postal code near Sherbrooke metro, due date, stores they'd go to, memberships
+              (Costco yes, Amazon Prime no). All brands shown.
+            </li>
+            <li>
+              Amazon without Prime: price includes shipping unless the order meets the free-shipping
+              minimum; Subscribe &amp; Save listed as its own price.
+            </li>
+            <li>
+              Flipp search for diapers near the postal code; parse count and size from item text;
+              ¢/diaper.
+            </li>
+            <li>
+              <code>prices/regular.csv</code>: everyday prices Jeff enters by hand (Costco, Amazon,
+              Walmart.ca). These are the baseline a flyer deal has to beat.
+            </li>
+            <li>
+              <code>uv run deals best --size newborn</code> prints the ranked list. Tests use saved
+              flyer fixtures.
+            </li>
+          </ul>
+          <p class="done">
+            Done when the CLI's top 5 matches what a person finds checking the flyers by hand for
+            one week.
+          </p>
+        </div>
+      </div>
+      <div class="phase">
+        <span class="tag">P2</span>
+        <div class="body">
+          <h3>App v1, deployed by hand</h3>
+          <p>
+            Static PWA reading <code>deals.json</code>: Best now, Deal, Compare, Setup (wireframes
+            below). Jeff runs <code>uv run deals refresh</code> then <code>npm run deploy</code>,
+            which pushes the build to GitHub Pages. Laura and Joe install it from Chrome ("Add to
+            home screen").
+          </p>
+          <p class="done">Done when both Android phones open it and see this week's deals.</p>
+        </div>
+      </div>
+      <div class="phase">
+        <span class="tag">P3</span>
+        <div class="body">
+          <h3>Automatic refresh</h3>
+          <p>
+            A GitHub Action runs the fetch every morning (and Thursday when flyers turn over),
+            writes the new <code>deals.json</code> to Pages. Python only: the app loads data at
+            runtime, so CI never rebuilds the app (jeff-ui is linked by local folder and CI can't
+            see it). The app shows "updated 3 h ago" and a stale warning past 2 days.
+          </p>
+          <p class="done">Done when a week passes with no manual step.</p>
+        </div>
+      </div>
+      <div class="phase">
+        <span class="tag">P4</span>
+        <div class="body">
+          <h3>More items, alerts</h3>
+          <ul>
+            <li>
+              Items become config: search terms plus a unit (per diaper, per wipe, per 100 g of
+              formula). Pull matching skills from Cooking.
+            </li>
+            <li>
+              "Stock up" threshold per item: highlight when ¢/diaper drops below it. Push or email
+              alerts are a later choice.
+            </li>
+            <li>Price history chart from the weekly snapshots.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="col" style="max-width: none">
+    <h2>Wireframes</h2>
+    <p class="lede">Low-fidelity. Prices are sample values, not real flyer data.</p>
+    <div class="phones">
+      <figure class="screen">
+        <div class="phone">
+          <div class="notch"></div>
+          <div class="bar">
+            <span class="t">Best now</span><span class="s">updated 3 h ago</span>
+          </div>
+          <div class="chips">
+            <span class="chip on">Newborn</span><span class="chip">Size 1</span
+            ><span class="chip">Any brand</span><span class="chip">≤ 10 km</span>
+          </div>
+          <div class="wbox hero">
+            <span class="small">Cheapest this week</span>
+            <div class="row">
+              <span class="brand">Parent's Choice · Newborn</span
+              ><span class="pill good">−22% vs usual</span>
+            </div>
+            <div class="row">
+              <span class="ppd">17.8¢</span><span class="small">$29.97 · 168 ct</span>
+            </div>
+            <span class="small">Walmart · 3.2 km from metro · until Wed</span>
+          </div>
+          <div class="wbox">
+            <div class="row">
+              <span class="brand">Kirkland · N</span><span class="ppd">28.7¢</span>
+            </div>
+            <span class="small"
+              >Costco · $49.99 · 174 ct · <span class="pill warn">members only</span></span
+            >
+          </div>
+          <div class="wbox">
+            <div class="row">
+              <span class="brand">Huggies Little Snugglers · N</span><span class="ppd">31.0¢</span>
+            </div>
+            <span class="small"
+              >Jean Coutu · 2 for $40 · 64 ct each <span class="pill warn">multi-buy</span></span
+            >
+          </div>
+          <div class="wbox">
+            <div class="row">
+              <span class="brand">Pampers Swaddlers · 1</span><span class="ppd">39.3¢</span>
+            </div>
+            <span class="small">Shoppers · $32.99 · 84 ct · +PC points</span>
+          </div>
+          <div class="wbox">
+            <div class="row">
+              <span class="brand">Pampers Swaddlers · N</span><span class="ppd">~42¢</span>
+            </div>
+            <span class="small"
+              >Pharmaprix · $14.99 · "select sizes, 30–36"
+              <span class="pill warn">count unclear</span></span
+            >
+          </div>
+          <div class="tabs">
+            <span class="on">Best now</span><span>Compare</span><span>Setup</span>
+          </div>
+        </div>
+        <figcaption>
+          <b>1 · Best now</b
+          ><span
+            >Opens here. One hero answer, then the ranked list. Every row: brand, ¢/diaper, store,
+            pack, conditions.</span
+          >
+        </figcaption>
+      </figure>
+
+      <figure class="screen">
+        <div class="phone">
+          <div class="notch"></div>
+          <div class="bar"><span class="t">‹ Deal</span><span class="s">Walmart</span></div>
+          <div class="img">flyer image</div>
+          <div class="wbox">
+            <span class="brand">Parent's Choice Diapers, Newborn, 168 ct</span>
+            <div class="row">
+              <span class="ppd" style="font-size: 1.5rem; color: var(--accent)">17.8¢</span
+              ><span class="small">$29.97 per box</span>
+            </div>
+            <span class="small">Valid Thu Nov 26 to Wed Dec 2</span>
+          </div>
+          <div class="wbox">
+            <span class="small">Usual price (last 8 weeks)</span>
+            <svg class="spark" viewBox="0 0 260 44" preserveAspectRatio="none">
+              <line x1="0" y1="14" x2="260" y2="14"></line>
+              <path d="M0 14 L37 12 L74 15 L111 13 L148 14 L185 12 L222 16 L260 36"></path>
+            </svg>
+            <div class="row">
+              <span class="small">usual 22.8¢</span><span class="pill good">save $8.40 / box</span>
+            </div>
+          </div>
+          <div class="wbox">
+            <span class="small">Conditions</span
+            ><span style="font-size: 0.82rem"
+              >Limit 4. In store and online. Price match at other stores possible.</span
+            >
+          </div>
+          <div class="btn">Directions</div>
+          <div class="btn ghost">Open flyer page</div>
+        </div>
+        <figcaption>
+          <b>2 · Deal</b
+          ><span
+            >Is this really cheap? Usual price from weekly history, conditions, and the way to the
+            store.</span
+          >
+        </figcaption>
+      </figure>
+
+      <figure class="screen">
+        <div class="phone">
+          <div class="notch"></div>
+          <div class="bar">
+            <span class="t">Compare</span><span class="s">Newborn · ¢ / diaper</span>
+          </div>
+          <div class="chips">
+            <span class="chip on">This week</span><span class="chip">Usual</span>
+          </div>
+          <div class="grid-mini">
+            <div class="h">Brand</div>
+            <div class="h">Walmart</div>
+            <div class="h">Costco</div>
+            <div class="h">Shoppers</div>
+            <div class="b">Parent's Choice</div>
+            <div class="best">17.8</div>
+            <div>—</div>
+            <div>—</div>
+            <div class="b">Kirkland</div>
+            <div>—</div>
+            <div class="best">28.7</div>
+            <div>—</div>
+            <div class="b">Huggies</div>
+            <div>33.1</div>
+            <div class="best">30.2</div>
+            <div>36.0</div>
+            <div class="b">Pampers Cruisers</div>
+            <div>41.5</div>
+            <div class="best">34.9</div>
+            <div>39.3</div>
+            <div class="b">Pampers Swaddlers</div>
+            <div>44.0</div>
+            <div>—</div>
+            <div class="best">42.0</div>
+          </div>
+          <p class="small" style="padding: 0 4px">
+            Shaded cell is the best store for that brand. Scrolls sideways for more stores.
+          </p>
+          <div class="wbox">
+            <span class="small">If you only buy Pampers</span
+            ><span style="font-size: 0.85rem">Costco is cheapest this week at 34.9¢.</span>
+          </div>
+          <div class="tabs">
+            <span>Best now</span><span class="on">Compare</span><span>Setup</span>
+          </div>
+        </div>
+        <figcaption>
+          <b>3 · Compare</b
+          ><span
+            >Brand × store grid for people loyal to a brand: where is <i>their</i> brand
+            cheapest.</span
+          >
+        </figcaption>
+      </figure>
+
+      <figure class="screen">
+        <div class="phone">
+          <div class="notch"></div>
+          <div class="bar">
+            <span class="t">Setup</span><span class="s">saved on this phone</span>
+          </div>
+          <div class="field">
+            <span class="lab">Due date</span>
+            <div class="input">2026-12-25</div>
+          </div>
+          <div class="wbox">
+            <span class="small">Suggested sizes</span
+            ><span style="font-size: 0.82rem"
+              >Newborn first weeks, Size 1 soon after. Don't stock up on Newborn: most babies
+              outgrow it fast.</span
+            >
+          </div>
+          <div class="field">
+            <span class="lab">Baby's here? Pick the size</span>
+            <div class="chips" style="padding: 0">
+              <span class="chip">N</span><span class="chip">1</span><span class="chip">2</span
+              ><span class="chip">3</span><span class="chip">4</span>
+            </div>
+          </div>
+          <div class="field">
+            <span class="lab">Brands</span>
+            <div class="chips" style="padding: 0">
+              <span class="chip on">All brands</span><span class="chip">Pampers</span
+              ><span class="chip">Huggies</span><span class="chip">Kirkland</span
+              ><span class="chip">Parent's Choice</span>
+            </div>
+          </div>
+          <div class="field">
+            <span class="lab">Memberships</span>
+            <div class="toggle">Costco member (unknown: shown, tagged)<span class="sw"></span></div>
+            <div class="toggle">Amazon Prime (off: shipping counted)<span class="sw"></span></div>
+            <div class="toggle">PC Optimum points count as savings<span class="sw"></span></div>
+          </div>
+          <div class="field">
+            <span class="lab">Max distance</span>
+            <div class="input">10 km</div>
+          </div>
+          <div class="tabs">
+            <span>Best now</span><span>Compare</span><span class="on">Setup</span>
+          </div>
+        </div>
+        <figcaption>
+          <b>4 · Setup</b
+          ><span
+            >Due date drives the sizes until the baby arrives; then pick the size. Stored on the
+            phone. Location is fixed in the repo: Sherbrooke metro.</span
+          >
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="col">
+    <h2>Risks</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Risk</th>
+            <th>Plan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Flyer text gives ranges ("select sizes, 18–40 ct") or no count</td>
+            <td>
+              Show ~¢ with a "count unclear" pill; keep a known-counts table per brand/line/size to
+              fill gaps.
+            </td>
+          </tr>
+          <tr>
+            <td>Flipp's endpoints are unofficial and may change</td>
+            <td>
+              Same risk Cooking already carries. Fixtures and tests catch breakage; manual prices
+              keep the app useful meanwhile.
+            </td>
+          </tr>
+          <tr>
+            <td>Amazon and Walmart.ca everyday prices block scraping</td>
+            <td>
+              Enter by hand in <code>prices/regular.csv</code>, dated. Revisit only if it's tedious.
+            </td>
+          </tr>
+          <tr>
+            <td>GitHub Pages on a free plan means a public repo</td>
+            <td>Only the metro station and a nearby postal code go in. No street address.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="col">
+    <h2>Decided</h2>
+    <ul>
+      <li>
+        Name <code>family-deals</code>; GitHub Pages hosting; Android phones; distance from
+        Sherbrooke metro.
+      </li>
+      <li>They drive: default max distance 10 km. All brands. Amazon without Prime.</li>
+      <li>Due date 2026-12-25, under four weeks away: P1 and P2 first.</li>
+    </ul>
+    <h2>Still needed</h2>
+    <ul>
+      <li>Costco membership: ask Laura and Joe. Until then Costco shows, tagged "members only".</li>
+    </ul>
+  </section>
+</div>

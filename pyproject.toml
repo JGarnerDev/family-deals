@@ -1,0 +1,28 @@
+[project]
+name = "deals"
+version = "0.1.0"
+description = "Finds the cheapest diapers (and later other baby and household items) near Laura and Joe in Montreal, ranked by unit price, as a phone app."
+requires-python = ">=3.14"
+dependencies = [
+    "notes-kit",
+]
+
+[project.scripts]
+deals = "deals.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/deals"]
+
+[tool.uv.sources]
+notes-kit = { git = "https://github.com/JGarnerDev/notes-kit", tag = "v0.3.0" }
+
+# Checks for the notes. src/deals/validate.py also checks the docs against schemas/doc.schema.yaml.
+[tool.notes-kit]
+dirs = ["stores"]
+
+[tool.notes-kit.refs]  # frontmatter field -> note type it must point at ("" = any note)
+related = ""

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+.run/
+node_modules/
+dist/
