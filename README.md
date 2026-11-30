@@ -2,7 +2,7 @@
 type: doc
 purpose: What this project is, its current state, and how to resume work.
 audience: [claude, human]
-updated: 2026-11-29
+updated: 2026-11-30
 see_also: [AGENTS.md, CLAUDE.md, TODO.md]
 ---
 
@@ -12,7 +12,7 @@ Finds the cheapest diapers (and later other baby and household items) near Laura
 
 ## Current state
 
-Scaffolded 2026-11-29; no data or screens yet. The plan and wireframes are in [`tasks/plan/`](tasks/plan/PLAN.md). For Laura and Joe (Android, near Sherbrooke metro), hosted on GitHub Pages.
+P1 done 2026-11-30: `uv run deals refresh` fetches Flipp flyers and online listings near Sherbrooke metro (postal code in `profile.yaml`) and writes `app/public/data/deals.json`; `uv run deals best [--size N]` prints the cheapest ¢/diaper. Hand prices (Costco, Amazon) go in `prices/regular.csv`. No screens yet. The plan and wireframes are in [`tasks/plan/`](tasks/plan/PLAN.md). For Laura and Joe (Android, near Sherbrooke metro), hosted on GitHub Pages.
 
 ## How to resume
 
@@ -29,7 +29,10 @@ Scaffolded 2026-11-29; no data or screens yet. The plan and wireframes are in [`
 | `CLAUDE.md` | imports `AGENTS.md`, plus Claude-only material |
 | `TODO.md` | next step, loose items, index of `tasks/` |
 | `VERSION`, `CHANGELOG.md` | current version and what changed |
-| `stores/` | the notes |
+| `stores/` | the notes: one per store, `flipp_names` maps Flipp merchants to it |
+| `profile.yaml` | Laura and Joe's landmark, postal code, due date, sizes, memberships (landmarks only: public repo) |
+| `prices/regular.csv` | hand-entered everyday prices |
+| `tests/` | pytest, on saved Flipp responses in `tests/fixtures/` |
 | `schemas/`, `templates/` | note schemas and starting points |
 | `tasks/` | one folder per piece of work |
 | `src/deals/` | the CLI |

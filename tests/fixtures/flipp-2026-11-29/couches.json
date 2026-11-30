@@ -1,0 +1,2290 @@
+{
+ "items": [
+  {
+   "id": 1052544989,
+   "merchant_name": "JYSK",
+   "name": "GEDVED Sofa, 2-seater",
+   "current_price": 449,
+   "original_price": 599,
+   "pre_price_text": "2 SEATER",
+   "post_price_text": null,
+   "sale_story": "Save $150",
+   "valid_from": "2026-11-19T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1052544962,
+   "merchant_name": "JYSK",
+   "name": "FALSLEV Sectional sofa",
+   "current_price": 699,
+   "original_price": 899,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "Save $200",
+   "valid_from": "2026-11-19T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1052544936,
+   "merchant_name": "JYSK",
+   "name": "MARSLEV Sectional sofa bed with storage, 3-seater, reversible chaise, dark grey",
+   "current_price": 949,
+   "original_price": 1159,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "Save $250, SAVE 20-60% OFF ALL FURNITURE",
+   "valid_from": "2026-11-19T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1052544929,
+   "merchant_name": "JYSK",
+   "name": "RUMFORD Sectional sofa bed with storage",
+   "current_price": 1999,
+   "original_price": 2699,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "Save $700",
+   "valid_from": "2026-11-19T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1052544807,
+   "merchant_name": "JYSK",
+   "name": "SHELTON Sectional sofa bed with storage, 3-seater, right-hand facing chaise, charcoal grey chenille",
+   "current_price": 1299,
+   "original_price": 1799,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "Save $500, 20-60% OFF ALMOST EVERYTHING!*",
+   "valid_from": "2026-11-19T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1052544909,
+   "merchant_name": "JYSK",
+   "name": "VEJLBY Sectional sofa bed",
+   "current_price": 1279,
+   "original_price": 1599,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "Save $320",
+   "valid_from": "2026-11-19T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1052544985,
+   "merchant_name": "JYSK",
+   "name": "GEDVED Sofa, 2-seater, pocket coil seating",
+   "current_price": 599,
+   "original_price": 799,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "Save $200",
+   "valid_from": "2026-11-19T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055665114,
+   "merchant_name": "Maxi",
+   "name": "COUCHES FORMAT ÉCONO HUGGIES | DIAPERS, N-8, 60-208 UN.",
+   "current_price": 34.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": "+tx",
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1055477919,
+   "merchant_name": "Super C",
+   "name": "couches pour bébé swaddlers Pampers | Pampers swaddlers baby diapers",
+   "current_price": 24.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": "+TX",
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1052544913,
+   "merchant_name": "JYSK",
+   "name": "DAUPHIN Power reclining sofa",
+   "current_price": 1299,
+   "original_price": 1699,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "Save $400",
+   "valid_from": "2026-11-19T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1054814156,
+   "merchant_name": "Meubles RD",
+   "name": "Gabby - 2-Seat Fabric Sofa - Grey",
+   "current_price": 399.99,
+   "original_price": 759.99,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-23T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1054814155,
+   "merchant_name": "Meubles RD",
+   "name": "Madonna - Corduroy Velvet Compressed Sofa-in-a-Box with Right Chaise - Cement Grey",
+   "current_price": 499.99,
+   "original_price": 699.99,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "NEW",
+   "valid_from": "2026-11-23T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1050395869,
+   "merchant_name": "Rossy",
+   "name": "Solid sofa cover",
+   "current_price": 15.96,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-10-29T04:00:00+00:00",
+   "valid_to": "2026-12-25T04:59:59+00:00",
+   "_L1": "Home & Garden",
+   "_L2": "Decor"
+  },
+  {
+   "id": 1056192849,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Sofa Lab Customizable 36\" Fabric Accent Chaise with Wood Legs – Teddy Raven",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Chairs"
+  },
+  {
+   "id": 1054907049,
+   "merchant_name": "Walmart",
+   "name": "Comhoma extendable Sofa",
+   "current_price": 498,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T02:00:00+00:00",
+   "valid_to": "2026-12-03T01:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofa Accessories"
+  },
+  {
+   "id": 1055102947,
+   "merchant_name": "Leon's",
+   "name": "Madrid Sofa - Beige",
+   "current_price": 649,
+   "original_price": 1299,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "SAVE $650",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056192780,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Customizable Sofa Lab Round 38\" Fabric Ottoman – Rose Accent Fabric",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Ottomans"
+  },
+  {
+   "id": 1056192942,
+   "merchant_name": "The Brick",
+   "name": "Shaquille O'Neal Home Titan 92\" Genuine Leather Power Reclining Sofa with Shaq-o-pedic Comfort – Earth",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Chairs"
+  },
+  {
+   "id": 1056192808,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Sofa Lab Customizable Cuddler 48\" Fabric Accent Chair – Plush Charcoal",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Chairs"
+  },
+  {
+   "id": 1056192870,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Customizable Sofa Lab Trunk 39\" Fabric Storage Ottoman – Tar Accent Fabric",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Ottomans"
+  },
+  {
+   "id": 1056192859,
+   "merchant_name": "The Brick",
+   "name": "Sofa Lab Accent Pillow – Chenille Moss",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Home & Garden",
+   "_L2": "Decor"
+  },
+  {
+   "id": 1055103830,
+   "merchant_name": "Leon's",
+   "name": "SELECT SOFAS",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "UP TO $1000 OFF",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056192888,
+   "merchant_name": "The Brick",
+   "name": "Sofa Lab Fabric Accent Pillow – Noir Accent Fabric",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Home & Garden",
+   "_L2": "Decor"
+  },
+  {
+   "id": 1056192902,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Customizable Sofa Lab Curve 88\" Fabric Sofa – Teddy Riverrock",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056192834,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Customizable Sofa Lab Arc 86\" Fabric Sofa – Plush Oyster",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1003884605,
+   "merchant_name": "Home Hardware",
+   "name": "Aliments en couche 18% AV layer feed",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-04-02T04:00:00+00:00",
+   "valid_to": "2027-01-01T04:59:59+00:00",
+   "_L1": "Business & Industrial",
+   "_L2": "Agriculture"
+  },
+  {
+   "id": 1056192786,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Sofa Lab Customizable Wingback 30\" Fabric Accent Chair – Rose Accent Fabric",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Chairs"
+  },
+  {
+   "id": 1056192757,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Sofa Lab Customizable Nest 42\" Fabric Swivel Accent Chair – Chenille White",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Chairs"
+  },
+  {
+   "id": 1056192799,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Sofa Lab Customizable Swivel 32\" Fabric Accent Chair – Rust Accent Fabric",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Chairs"
+  },
+  {
+   "id": 1056192767,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Sofa Lab Customizable Club 36\" Fabric Accent Chair with Wood Legs – Marine Accent Fabric",
+   "current_price": null,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Chairs"
+  },
+  {
+   "id": 1054143867,
+   "merchant_name": "Brunet",
+   "name": "Personnelle Couches sélectionnées",
+   "current_price": 22.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1054144208,
+   "merchant_name": "Brunet",
+   "name": "HUGGIES Couches sélectionnées",
+   "current_price": 12.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1055087908,
+   "merchant_name": "Walmart",
+   "name": "Mainstays 67\" studio futon sofa bed",
+   "current_price": 178,
+   "original_price": 198,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "SAVE 20",
+   "valid_from": "2026-11-30T02:00:00+00:00",
+   "valid_to": "2026-12-03T01:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Futons"
+  },
+  {
+   "id": 1054143884,
+   "merchant_name": "Brunet",
+   "name": "PLAYTEX Sacs pour couches sélectionnés",
+   "current_price": 22.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1056186444,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Lennox 79\" Chenille Fabric Sofa with Reversible Cushions and Accent Pillows - Taupe",
+   "current_price": 349.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-01T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055105034,
+   "merchant_name": "Leon's",
+   "name": "Vermont 44\" Sofa Table - Deep Espresso",
+   "current_price": 349,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Tables"
+  },
+  {
+   "id": 1056187105,
+   "merchant_name": "The Brick",
+   "name": "Kort & Co. Freeman 88\" Linen-Look Fabric Sofa with Wood Base and Tufted Back Cushions - Charcoal Grey",
+   "current_price": 1199.97,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Chairs"
+  },
+  {
+   "id": 1056190007,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Customizable Sofa Lab Arc 40\" Fabric Chair – Plush Oyster",
+   "current_price": 1099.97,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Chairs"
+  },
+  {
+   "id": 1056189972,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Customizable Sofa Lab Curve 40\" Fabric Chair – Teddy Riverrock",
+   "current_price": 1099.97,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Chairs"
+  },
+  {
+   "id": 1056189964,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Customizable Sofa Lab Curve 88\" Fabric Sofa Bed - Chenille White",
+   "current_price": 1379.97,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056189995,
+   "merchant_name": "The Brick",
+   "name": "Made in Canada Customizable Sofa Lab Arc 63\" Fabric Loveseat – Plush Oyster",
+   "current_price": 1379.97,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055102694,
+   "merchant_name": "Leon's",
+   "name": "Cielo Reversible Pop-Up Sofa Bed - Java",
+   "current_price": 999,
+   "original_price": 1999,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "SAVE $1000",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055105047,
+   "merchant_name": "Leon's",
+   "name": "Elenore 60\" Sofa Table - Light Brown",
+   "current_price": 497,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Tables"
+  },
+  {
+   "id": 1056186410,
+   "merchant_name": "The Brick",
+   "name": "Chandler 82\" Chenille Fabric Reclining Sofa - Grey",
+   "current_price": 489.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-08T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1054814195,
+   "merchant_name": "Meubles RD",
+   "name": "Damien - Modular Reclining Sofa with Drop-Down Backrest and Cup Holders - 3 pcs",
+   "current_price": 999.99,
+   "original_price": 2099.99,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-23T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056188141,
+   "merchant_name": "The Brick",
+   "name": "Primrose 81\" Chenille Fabric Power Reclining Sofa with Power Headrest – Linen",
+   "current_price": 959.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056188191,
+   "merchant_name": "The Brick",
+   "name": "Chateau d'Ax Venice 91\" 100% Genuine Leather Sofa – Light Brown",
+   "current_price": 1039.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1054814177,
+   "merchant_name": "Meubles RD",
+   "name": "Zirus - Polyester Reclining 3-Seat Sofa - Beige",
+   "current_price": 699.99,
+   "original_price": 1399.99,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-23T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055103687,
+   "merchant_name": "Leon's",
+   "name": "Lucie Reclining Sofa - Charcoal",
+   "current_price": 687,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056187627,
+   "merchant_name": "The Brick",
+   "name": "Waverly 90.9\" Contemporary Fabric Sofa with Removable Back Cushion - Linen",
+   "current_price": 639.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056187662,
+   "merchant_name": "The Brick",
+   "name": "Curt 85\" Genuine Leather Sofa with Button Tufting - Black",
+   "current_price": 799.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056187692,
+   "merchant_name": "The Brick",
+   "name": "83\" Quest Power Reclining Sofa",
+   "current_price": 879.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055102875,
+   "merchant_name": "Leon's",
+   "name": "Orleans Sofa - Beige",
+   "current_price": 699,
+   "original_price": 1399,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "SAVE $700, 50% OFF",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055102768,
+   "merchant_name": "Leon's",
+   "name": "Verissimo Leather Sofa - Silver",
+   "current_price": 799,
+   "original_price": 1599,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "SAVE $800",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056186916,
+   "merchant_name": "The Brick",
+   "name": "Kort & Co. Freeman 88\" Linen-Look Fabric Sofa with Wood Base and Tufted Back Cushions - Dove White",
+   "current_price": 639.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055102703,
+   "merchant_name": "Leon's",
+   "name": "Loren Queen Sofa Bed",
+   "current_price": 1499,
+   "original_price": 1539,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "SAVE 40%",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055103636,
+   "merchant_name": "Leon's",
+   "name": "Peyton Power Reclining Sofa",
+   "current_price": 999,
+   "original_price": 1999,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "SAVE $1000",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055103590,
+   "merchant_name": "Leon's",
+   "name": "Virna Full Sofa Bed - Grey",
+   "current_price": 1499,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "BEST SELLER",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056187703,
+   "merchant_name": "The Brick",
+   "name": "Stratus 108\" Faux Fur Fabric Full-Size Sofa Bed with Power Sliding - Fog Grey",
+   "current_price": 1199.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": "When you buy the matching chair",
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055102794,
+   "merchant_name": "Leon's",
+   "name": "Dallas Reclining Sofa With Drop Down Table - Mocha",
+   "current_price": 999,
+   "original_price": 1999,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "SAVE $1000",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055103618,
+   "merchant_name": "Leon's",
+   "name": "Maxwell Power Reclining Sofa - Brown",
+   "current_price": 999,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055103571,
+   "merchant_name": "Leon's",
+   "name": "San Antonio Dual Power Reclining Sofa - Grey",
+   "current_price": 1547,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056188292,
+   "merchant_name": "The Brick",
+   "name": "Zen 86\" Leather-Look Fabric Power Reclining Massage Sofa with Power Headrests and Drop-Down Console - Black",
+   "current_price": 1759.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": "When you buy the matching loveseat or chair",
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Chairs"
+  },
+  {
+   "id": 1056187999,
+   "merchant_name": "The Brick",
+   "name": "Sofa Table",
+   "current_price": 549.95,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Tables"
+  },
+  {
+   "id": 1056189883,
+   "merchant_name": "The Brick",
+   "name": "86\" Arc Sofa",
+   "current_price": 559.99,
+   "original_price": null,
+   "pre_price_text": "SOFA",
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056189857,
+   "merchant_name": "The Brick",
+   "name": "88\" Curve Sofa",
+   "current_price": 559.99,
+   "original_price": null,
+   "pre_price_text": "SOFA",
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056188152,
+   "merchant_name": "The Brick",
+   "name": "River 87\" Linen-Look Fabric Sofa with Wood Base and Legs",
+   "current_price": 599.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "When you buy the matching loveseat or chair",
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055103716,
+   "merchant_name": "Leon's",
+   "name": "Micah Sofa - Beige",
+   "current_price": 599,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1054814198,
+   "merchant_name": "Meubles RD",
+   "name": "Alpine - Power Modular Reclining Sofa and Drop-Down Backrest with Reading Lights - 3 pcs",
+   "current_price": 1799.99,
+   "original_price": 2599.99,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-23T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1055103526,
+   "merchant_name": "Leon's",
+   "name": "Stampede Leather Sofa - Chestnut",
+   "current_price": 1699,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1054814197,
+   "merchant_name": "Meubles RD",
+   "name": "MONACO Power Reclining Sofa, Retractable Cup Holders, Fold-Down Backrest & LED Lighting - Grey",
+   "current_price": 1999.99,
+   "original_price": 3199.99,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-23T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1057485325,
+   "merchant_name": "Tanguay",
+   "name": "Eliana Recline Sofa Condo | Grey",
+   "current_price": 2099.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-27T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1056193180,
+   "merchant_name": "The Brick",
+   "name": "Hydeline Sarina Leather Sofa",
+   "current_price": 1799.95,
+   "original_price": 2299.95,
+   "pre_price_text": null,
+   "post_price_text": "FREE SHIPPING",
+   "sale_story": "SAVE $500",
+   "valid_from": "2026-11-29T23:00:00+00:00",
+   "valid_to": "2026-12-10T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1054814141,
+   "merchant_name": "Meubles RD",
+   "name": "Orlando - Power Reclining Sofa with Cup Holders, Fold-Down Seat and Audio System - Black",
+   "current_price": 2999.99,
+   "original_price": 4499.99,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-23T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1054814144,
+   "merchant_name": "Meubles RD",
+   "name": "Madrid - Power Modular Reclining Sofa with Massage, Heat, and Drop-Down Backrest - 3 pcs",
+   "current_price": 2999.99,
+   "original_price": 3699.99,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-23T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1057485335,
+   "merchant_name": "Tanguay",
+   "name": "Art IV Power Reclining Sofa | Black",
+   "current_price": 3699.95,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-27T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1057485331,
+   "merchant_name": "Tanguay",
+   "name": "Laurence Power Recline Sofa | Brown",
+   "current_price": 4269.95,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-27T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  },
+  {
+   "id": 1057485336,
+   "merchant_name": "Tanguay",
+   "name": "Brooke Power Recline Condo Sofa | Dark Brown",
+   "current_price": 4699.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-27T05:00:00+00:00",
+   "valid_to": "2026-11-30T04:59:59+00:00",
+   "_L1": "Furniture",
+   "_L2": "Sofas"
+  }
+ ],
+ "ecom_items": [
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Dorel Dhp Marbella 3-Seater Sofa Green Medium (Width 70\"- 86\")",
+   "current_price": 383.97,
+   "original_price": 549.97,
+   "sku": "6000203275439"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Comfykids® 2-In-1 Flip Sofa Galaxy",
+   "current_price": 81.98,
+   "original_price": 91.97,
+   "sku": "6000189477673"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Comfykids® 2-In-1 Flip Sofa Balloons",
+   "current_price": 81.98,
+   "original_price": 91.97,
+   "sku": "6000196065319"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Comfykids® 2-In-1 Flip Sofa Clouds",
+   "current_price": 81.98,
+   "original_price": 91.97,
+   "sku": "6000189477667"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Comfykids® 2-In-1 Flip Sofa Swirls",
+   "current_price": 81.98,
+   "original_price": 91.97,
+   "sku": "6000189477670"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Comfykids® 2-In-1 Flip Sofa Cheetah",
+   "current_price": 81.98,
+   "original_price": 91.97,
+   "sku": "6000189477664"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Comfykids® 2-In-1 Flip Sofa Moon & Stars",
+   "current_price": 81.98,
+   "original_price": 91.97,
+   "sku": "6000189477661"
+  },
+  {
+   "id": 0,
+   "merchant": "Best Buy",
+   "name": "HOMCOM 5-in-1 Convertible Sofa Bed, 78.7\" Folding Boneless Futon Couch with Fixed-Shape Frame & 2 Pillows, Floor Sofa Loveseat Sleeper for Living Room, Bedroom",
+   "current_price": 414.99,
+   "original_price": null,
+   "sku": "20064755"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Mainstays Rolled Arm Sofa, Cream Fabric Upholstery Cream",
+   "current_price": 399.97,
+   "original_price": null,
+   "sku": "38KVDKPX57VC"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Mainstays 76 Inch Indoor Fabric Sofa, Dark Grey",
+   "current_price": 399.97,
+   "original_price": null,
+   "sku": "6000208530704"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Outsunny | Three Sofa Wicker Outdoor Sofa With White Wicker Frame - Cushions Included | Rona",
+   "current_price": 449,
+   "original_price": null,
+   "sku": "EA-330809211"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | 55-In Modern Tufted Linen Loveseat Sofa - Dark Blue | Rona",
+   "current_price": 329,
+   "original_price": null,
+   "sku": "EA-332080216"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Linon Payton Sofa Bed, Grey Grey",
+   "current_price": 479.97,
+   "original_price": null,
+   "sku": "6000206329665"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Indoor Upholstered Sofa Bed 58-In - Dark Grey, Grey/Red | Rona",
+   "current_price": 479,
+   "original_price": null,
+   "sku": "EA-332096565"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Dorel Mr. Kate Winston Sofa With Pocket Coils Green Medium (Width 70\"- 86\")",
+   "current_price": 494.96,
+   "original_price": null,
+   "sku": "1N8CDWC4C6YB"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Noble House 70.8\" Corduroy Modular Sofa,2-In-1 Floor Sofa Bed With Cup Holders & Storage Pockets,multi-Functional,beige Beige",
+   "current_price": 454.97,
+   "original_price": null,
+   "sku": "13ENUCXN3Y2D"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Noble House 70.8\" Corduroy Modular Sofa,2-In-1 Floor Sofa Bed With Cup Holders & Storage Pockets,multi-Functional,green Green",
+   "current_price": 454.97,
+   "original_price": null,
+   "sku": "2S3DPJJ8P1EB"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Dark Green L-Shaped Sofa Sectional Sofa With Chaise Lounge | Rona",
+   "current_price": 509.99,
+   "original_price": null,
+   "sku": "EA-332096606"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Noble House 70.8\" Corduroy Modular Sofa,2-In-1 Floor Sofa Bed With Cup Holders & Storage Pockets,multi-Functional,gray Grey",
+   "current_price": 454.97,
+   "original_price": null,
+   "sku": "1CWPAPQUPO5N"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Noble House 70.8\" Corduroy Modular Sofa,2-In-1 Floor Sofa Bed With Cup Holders & Storage Pockets,multi-Functional,black Black",
+   "current_price": 454.97,
+   "original_price": null,
+   "sku": "1A2AFDBREDN3"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | 2-Seater Sofa Couch With 8.3-In Thick Velvet Padding And Wood Legs - Grey | Rona",
+   "current_price": 321,
+   "original_price": null,
+   "sku": "EA-332080327"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | 2-Seater Sofa Couch With 8.3-In Thick Corduroy Padding And Wood Legs - Cream | Rona",
+   "current_price": 321,
+   "original_price": null,
+   "sku": "EA-332080317"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Canada IMHome Convertible Sofa Bed in Grey",
+   "current_price": 519.99,
+   "original_price": 999.99,
+   "sku": "MKP-100047"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Dhp Bryanna 3 Seater Sofa, Gray Velvet Black Medium (Width 70\"- 86\")",
+   "current_price": 539.97,
+   "original_price": null,
+   "sku": "1UHU8JIAG053"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Sofa 3-Seater In Corduroy With 2 Pillows - Beige | Rona",
+   "current_price": 553,
+   "original_price": null,
+   "sku": "EA-332109113"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Zinus Jackie 71-Inch Classic Upholstered Sofa",
+   "current_price": 570.97,
+   "original_price": null,
+   "sku": "6000203746610"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | 3-Seater Cushioned Sofa With Cup Holder And Plastic Legs - Light Grey | Rona",
+   "current_price": 545,
+   "original_price": null,
+   "sku": "EA-332080403"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Brassex Dominica Upholstered Sofa For Living Room And Apartment With Pocket Spring Seating And Metal Legs, Grey",
+   "current_price": 549,
+   "original_price": null,
+   "sku": "2NIHVSYIFEWG"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Better Homes & Gardens Springwood Wood Frame 83.46\" Sofa, Light Honey Natural Linen",
+   "current_price": 598,
+   "original_price": null,
+   "sku": "6000208579449"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Zinus Jackie 71-Inch Classic Upholstered Sofa",
+   "current_price": 570.97,
+   "original_price": null,
+   "sku": "6000203746613"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Storrow Sofa in Stone, Fabric",
+   "current_price": 599.99,
+   "original_price": 699.99,
+   "sku": "AFHS-2920338"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Amesley Sofa in Smoke, Fabric by Ashley",
+   "current_price": 629.99,
+   "original_price": 699.99,
+   "sku": "AFHS-3200538"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Indoor Upholstered Sofa Bed 60-In - Grey, Grey/Red | Rona",
+   "current_price": 639.99,
+   "original_price": null,
+   "sku": "EA-332096612"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Amesley Sofa in Ivory, Fabric",
+   "current_price": 629.99,
+   "original_price": 699.99,
+   "sku": "AFHS-3200638"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Storrow Sofa in Iron, Fabric",
+   "current_price": 599.99,
+   "original_price": 699.99,
+   "sku": "AFHS-2920438"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Altari Sofa in Alloy, Fabric",
+   "current_price": 599.99,
+   "original_price": 799.99,
+   "sku": "AFHS-8721438"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Zinus Denzel 68 Inch 3 Seat Bamboo Sofa",
+   "current_price": 594.97,
+   "original_price": 718.98,
+   "sku": "6000208803642"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Cushioned Linen Sectional Sofa With Ottoman And Plastic Legs - Dark Grey | Rona",
+   "current_price": 532,
+   "original_price": 559.99,
+   "sku": "EA-332080443"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | 3-Seater Tufted Linen Sectional Sofa Couch With Ottoman - Dark Grey | Rona",
+   "current_price": 634,
+   "original_price": 667,
+   "sku": "EA-332080230"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Noble House 80\" 3-Seater Couch For Living Room,boneless Upholstered Floor Sofa With 2 Pillows,modern Design,white White",
+   "current_price": 598.97,
+   "original_price": null,
+   "sku": "5RZOXYRIKEUD"
+  },
+  {
+   "id": 0,
+   "merchant": "Best Buy",
+   "name": "HOMCOM Sectional Sofa, 4 Seater Corner Sofa with Double Chaise Lounge, Modern U Shape Couch with Wooden Legs and Arms, Fabric Sofa for Living Room, Bedroom",
+   "current_price": 559.99,
+   "original_price": null,
+   "sku": "17719652"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Dorel Dhp Marbella 2-Seater Loveseat Sofa Green Small (Width Under 70\")",
+   "current_price": 599.97,
+   "original_price": null,
+   "sku": "6000203275433"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Mr. Kate Tess Sofa, Blue Velvet Blue Medium (Width 70\"- 86\")",
+   "current_price": 681.36,
+   "original_price": null,
+   "sku": "6000206721481"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Sofa 3-Seater In Polyester With Spring Cushion Cup Holder - Dark Grey | Rona",
+   "current_price": 699.99,
+   "original_price": null,
+   "sku": "EA-332109050"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Brassex | Calder Upholstered Sofa With Pocket Spring Seating And Metal Legs - Beige, Beige/Red | Rona",
+   "current_price": 698,
+   "original_price": null,
+   "sku": "EA-332117688"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Noble House 98.4\" Modern Compressed Sofa,cloud Corduroy 3-Seater With 2 Pillows,no Assembly Required,deep Seat,orange Orange",
+   "current_price": 700.97,
+   "original_price": null,
+   "sku": "1QQ2ZPZ24AY9"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Noble House 106.3\" Cloud Modular Sectional Sofa,l-Shape Chaise With Deep Seat For Living Room Bedroom,blue Blue+Left",
+   "current_price": 723.97,
+   "original_price": null,
+   "sku": "2GP19I7EI5FS"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Noble House 106.3\" Cloud Modular Sectional Sofa,l-Shape Chaise With Deep Seat For Living Room Bedroom,gray Gray+Left",
+   "current_price": 723.97,
+   "original_price": null,
+   "sku": "5X2WCJDJ2ZS4"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Brassex | Daphne All-Foam Sofa With Pocket Coil Seating And Channel Tufting - Grey | Rona",
+   "current_price": 719.99,
+   "original_price": null,
+   "sku": "EA-332117691"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Take Me Home Furniture Take Me Home - Canyon Sofa Bed Sofa Bed With 3 Position Back Rest",
+   "current_price": 711.98,
+   "original_price": null,
+   "sku": "6000201082632"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Noble House 106.3\" Cloud Modular Sectional Sofa,l-Shape Chaise With Deep Seat For Living Room Bedroom,green Green+Right",
+   "current_price": 723.97,
+   "original_price": null,
+   "sku": "5CY3HRC2RL64"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Sunnydaze Decor | Longford Rattan Chaise Sofa Patio Sectional Furniture Set Charcoal, Charcoal/Tan | Rona",
+   "current_price": 693,
+   "original_price": null,
+   "sku": "EA-332015453"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Modern Convertible Tufted Linen Sofa Bed, Folding Futon Bed Couch - Charcoal Grey, Grey/Charcoal | Rona",
+   "current_price": 681,
+   "original_price": 716,
+   "sku": "EA-332080289"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Corliving Caroline Modern 3-Seater Fabric Upholstered Couch - Comfy Sofa For Living Room - Stylish Gray Sofas Furniture - Comfortable Couches For Livi",
+   "current_price": 659.97,
+   "original_price": null,
+   "sku": "4VI48UR7V810"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | 2-In-1 Pull-Out L-Shaped Sofa Bed 81-In - Dark Grey | Rona",
+   "current_price": 751,
+   "original_price": 789.99,
+   "sku": "EA-332096495"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Velago Patio Furniture Velago Attalens Adjustable Polyester Sectional Sleeper Sofa, Light Grey Light Grey",
+   "current_price": 757.97,
+   "original_price": null,
+   "sku": "6000198100854"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Dorel Dhp Marbella 3-Seater Sofa Gray Medium (Width 70\"- 86\")",
+   "current_price": 799,
+   "original_price": null,
+   "sku": "6000203275436"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Bethley Sofa in Beige, Fabric by Ashley",
+   "current_price": 799.99,
+   "original_price": 999.99,
+   "sku": "AFHS-2887038"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Corduroy L Shape 3-Seater Corner Sofa With Lounge Chair - Beige | Rona",
+   "current_price": 798,
+   "original_price": null,
+   "sku": "EA-332080246"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Novogratz Magnolia Reversible Sectional Sofa With Pillows Gray Medium (Width 70\"- 86\")",
+   "current_price": 804.97,
+   "original_price": null,
+   "sku": "6000205731319"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Novogratz Magnolia Reversible Sectional Sofa With Pillows Black Medium (Width 70\"- 86\")",
+   "current_price": 814.97,
+   "original_price": null,
+   "sku": "6000205730785"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | 94-In Modern Corduroy Fabric Lounge Chair Corner Sectional Sofa - Charcoal Grey, Grey/Charcoal | Rona",
+   "current_price": 827,
+   "original_price": 870,
+   "sku": "EA-332093079"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Outsunny | 6-Piece Black Metal And Brown Wicker Patio Conversation Sofa Set With White Cushions Included, White/Black/Brown | Rona",
+   "current_price": 824,
+   "original_price": null,
+   "sku": "EA-330820267"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | 94-In Modern Corduroy Fabric Lounge Chair Corner Sectional Sofa - Cream White | Rona",
+   "current_price": 854,
+   "original_price": 898,
+   "sku": "EA-332093118"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Pull Out Sectional Sofa Bed With Reversible Storage Ottoman - Beige | Rona",
+   "current_price": 849.99,
+   "original_price": null,
+   "sku": "EA-332118845"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Brassex | Casper Sofa W/ 2 Accent Cushions - Light Grey | Rona",
+   "current_price": 838,
+   "original_price": null,
+   "sku": "EA-332078591"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Cushioned Linen Sectional Sofa With Lounge Chair - Cream White | Rona",
+   "current_price": 833,
+   "original_price": 876,
+   "sku": "EA-332080241"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | 112.2-In W Polyester Modern U-Shaped Sofa W/ Double Chaise Lounge - Beige | Rona",
+   "current_price": 877,
+   "original_price": 923,
+   "sku": "EA-332086803"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Velago Patio Furniture Velago Attalens Adjustable Faux Leather Sectional Sleeper Sofa, Black Black",
+   "current_price": 898.98,
+   "original_price": null,
+   "sku": "6000198100774"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Velago Patio Furniture Velago Attalens Sectional Faux Leather Sleeper Sofa, Grey Grey",
+   "current_price": 898.98,
+   "original_price": null,
+   "sku": "6GP4TL0FHYPW"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Amesley Sofa Chaise in Ivory, Fabric",
+   "current_price": 899.99,
+   "original_price": 999.99,
+   "sku": "AFHS-3200618"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Sofa L-Shape In Polyester With Chaise Lounge - Charcoal Grey, Grey/Charcoal | Rona",
+   "current_price": 909.99,
+   "original_price": null,
+   "sku": "EA-332109001"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Amesley Sofa Chaise in Smoke, Fabric",
+   "current_price": 899.99,
+   "original_price": 999.99,
+   "sku": "AFHS-3200518"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Velago Patio Furniture Velago Attalens Adjustable Polyester Sectional Sleeper Sofa, Dark Grey Dark Grey",
+   "current_price": 898.98,
+   "original_price": null,
+   "sku": "6000198102164"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Velago Patio Furniture Velago Attalens Adjustable Faux Leather Sectional Sleeper Sofa, Cream",
+   "current_price": 924.98,
+   "original_price": null,
+   "sku": "6000198099265"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Dhp Noah Sectional Sofa Bed With Storage, Twin, Green Velvet Blue Large Futon (Width Over 79'')",
+   "current_price": 1479.97,
+   "original_price": null,
+   "sku": "6000202773865"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Gaelon Sofa in Beige, Fabric",
+   "current_price": 1124.99,
+   "original_price": 1249.99,
+   "sku": "AFHS-3730738"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Ultimax Power Reclining Sofa in Shadow",
+   "current_price": 1889.99,
+   "original_price": 2099.99,
+   "sku": "AFHS-8350515"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "K-Living Chenille Fabric 3-Pcs Sofa Set In Dark Grey For Living Room, Includes Sofa, Loveseat And Chair Dark Grey",
+   "current_price": 1380.97,
+   "original_price": 1541.97,
+   "sku": "6000208798922"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley TwinBrooke Power Reclining Sofa in Alloy",
+   "current_price": 2399.99,
+   "original_price": 2899.99,
+   "sku": "AFHS-6420315"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Evereast Pass- Reclining Sofa in Beige",
+   "current_price": 1099.99,
+   "original_price": 1599.99,
+   "sku": "AFHS-5430488"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Orlen Reclining Sofa in Black",
+   "current_price": 1169.99,
+   "original_price": 1299.99,
+   "sku": "AFHS-8160381"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Carianna Sofa in Brown, Leather",
+   "current_price": 2159.99,
+   "original_price": 2399.99,
+   "sku": "AFHS-5760438"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Padova- Sofa in Beige, Fabric",
+   "current_price": 999.99,
+   "original_price": 1399.99,
+   "sku": "AFHS-3370638"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Alphons Reclining Sofa in Putty",
+   "current_price": 989.99,
+   "original_price": 1099.99,
+   "sku": "AFHS-2820188"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Tasselton- Sofa Chaise in Snow",
+   "current_price": 2024.99,
+   "original_price": 2249.99,
+   "sku": "AFHS-9250418"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Mossano Sofa in Brown, Leather",
+   "current_price": 1979.99,
+   "original_price": 2199.99,
+   "sku": "AFHS-7290738"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Lonoke Sofa in Grey, Fabric",
+   "current_price": 1034.99,
+   "original_price": 1149.99,
+   "sku": "AFHS-5050438"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Alphons Reclining Sofa in Briar by Ashley",
+   "current_price": 989.99,
+   "original_price": 1099.99,
+   "sku": "AFHS-2820288C"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Laylabrook- Sofa in Teal, Fabric",
+   "current_price": 1619.99,
+   "original_price": 1799.99,
+   "sku": "AFHS-9220638"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Belcaro Place- Sofa in Beige",
+   "current_price": 1349.99,
+   "original_price": 1499.99,
+   "sku": "AFHS-7970238"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Monaghan- Sofa in Beige, Fabric by Ashley",
+   "current_price": 1799.99,
+   "original_price": 1999.99,
+   "sku": "AFHS-9620538"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Stoughton Sofa in Beige, Fabric by Ashley",
+   "current_price": 1601.99,
+   "original_price": 1779.99,
+   "sku": "AFHS-5680338"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Corliving Caroline Modern Light Gray Upholstered 2-Piece Chair And 3-Seater Sofa Set For Living Room - Elegant Sofa And Chair Set, Perfect Sofa And Ch",
+   "current_price": 1619.97,
+   "original_price": null,
+   "sku": "6OX78TWGTGWZ"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Tulen Reclining Sofa in Grey, Fabric",
+   "current_price": 989.99,
+   "original_price": 1099.99,
+   "sku": "AFHS-9860688"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Maggie Sofa in Beige, Fabric by Ashley",
+   "current_price": 999.99,
+   "original_price": 1449.99,
+   "sku": "AFHS-5200338"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Jasperson- Power Reclining Sofa in Beige by Ashley",
+   "current_price": 1799.99,
+   "original_price": 1999.99,
+   "sku": "AFHS-5390215"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Shadsburne Sofa in Granite, Fabric by Ashley",
+   "current_price": 1349.99,
+   "original_price": 1499.99,
+   "sku": "AFHS-5590338"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Frohn Reclining Sofa in Chocolate, Fabric",
+   "current_price": 999.99,
+   "original_price": 1899.99,
+   "sku": "AFHS-3740788C"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Janesson Sofa in Brown, Fabric by Ashley",
+   "current_price": 999.99,
+   "original_price": 1099.99,
+   "sku": "AFHS-1127038"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Shadsburne Sofa in Earth, Fabric by Ashley",
+   "current_price": 1349.99,
+   "original_price": 1499.99,
+   "sku": "AFHS-5590238"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Deko Living | Outdoor Compressed Modular Sofa + Sofa Chairs And Ottoman Set - Grey | Rona",
+   "current_price": 1999,
+   "original_price": null,
+   "sku": "EA-332082061"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Stairatt Sofa in Grey, Fabric",
+   "current_price": 971.99,
+   "original_price": 1079.99,
+   "sku": "AFHS-2850238"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Ultimax Power Reclining Sofa in Brownstone",
+   "current_price": 1889.99,
+   "original_price": 2099.99,
+   "sku": "AFHS-8350415"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Deko Living | Outdoor Compressed Modular Sofa + Sofa Chairs And Ottoman Set - Brown | Rona",
+   "current_price": 1999,
+   "original_price": null,
+   "sku": "EA-332082063"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Padova- Queen Sofa Sleeper, Fabric",
+   "current_price": 1599.99,
+   "original_price": 1999.99,
+   "sku": "AFHS-3370639"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Whitehaven- Sofa in Oyster by Ashley",
+   "current_price": 1399.99,
+   "original_price": 1999.99,
+   "sku": "AFHS-7741138"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "TwinBrooke Power Reclining Sofa in Black by Ashley",
+   "current_price": 2399.99,
+   "original_price": 2899.99,
+   "sku": "AFHS-6420215"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Urban Cali | Venice Sleeper Sectional Sofa Bed With Reversible Storage Chaise, Grey | Rona",
+   "current_price": 1299,
+   "original_price": null,
+   "sku": "EA-332060143"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "K-Living Larissa Recliner 3pcs Sofa Set In Dark Grey Palomino Fabric Dark Grey",
+   "current_price": 2299.97,
+   "original_price": 4429.97,
+   "sku": "0XWUMNKKXRP6"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Better Homes & Gardens Weston 107.5\" Cloud Modular Sectional Sofa, Blue Fabric Upholstery Heather Blue",
+   "current_price": 1119.97,
+   "original_price": null,
+   "sku": "1HJD5J62DLJN"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Better Homes & Gardens Weston 107.5\" Cloud Modular Sectional Sofa, Wheat Fabric Upholstery Heathered Wheat",
+   "current_price": 1118,
+   "original_price": null,
+   "sku": "3Q77GG9O9UPS"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homy Casa | Chesterfield 3-Seat Sofa W/ Tufted Back And Nailhead Trim + Round Legs | Rona",
+   "current_price": 1314,
+   "original_price": 1570.99,
+   "sku": "EA-332087791"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Best Selling Home Decor | Lumina Modern Upholstered 3-Seater Sofa With Plush Upholstery And Turned Legs - Grey, Grey/Red | Rona",
+   "current_price": 1080,
+   "original_price": 1301,
+   "sku": "EA-332111841"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Primo International Primo Marisol 80 In. Queen Sleeper Sofa With Usb Ports & Power Outlets, Pull-Out Bed, Cushioned Seating, Modern Design – Dark Grey",
+   "current_price": 1534.98,
+   "original_price": null,
+   "sku": "6000207713351"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Corliving Ava Modern Upholstered Left Facing Sectional Sofa Blue Extra Large ( Width Over 100\")",
+   "current_price": 2559.97,
+   "original_price": null,
+   "sku": "6000205894204"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Sofa Bed U-Shape In Corduroy - Grey | Rona",
+   "current_price": 1425,
+   "original_price": 1499.99,
+   "sku": "EA-332109016"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Velago Patio Furniture Velago Attalens Sectional Faux Leather Sleeper Sofa, Brown Brown",
+   "current_price": 1113.98,
+   "original_price": null,
+   "sku": "2VUIJZHFEGUG"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Urban Cali | Venice Sleeper Sectional Sofa Bed With Reversible Storage Chaise | Rona",
+   "current_price": 1299,
+   "original_price": null,
+   "sku": "EA-332060132"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Velago | Attalens Dark Grey Polyester Blend Sectional Sleeper Sofa | Rona",
+   "current_price": 1488,
+   "original_price": null,
+   "sku": "EA-332097401"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Acme Furniture Acme Mariana Sofa (Motion) In Silver Blue Fabric Silver Blue Fabric Small (Width Under 70\")",
+   "current_price": 2379.97,
+   "original_price": null,
+   "sku": "6000201431674"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Velago | Attalens Black Polyester Blend Sectional Sleeper Sofa | Rona",
+   "current_price": 1488,
+   "original_price": null,
+   "sku": "EA-332097402"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "K-Living Larissa Recliner Sofa In Grey Palomino Fabric Grey",
+   "current_price": 1042.97,
+   "original_price": 1859.97,
+   "sku": "25NB8ODYW5OX"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homy Casa | 3-Seat Sofa W/ Tufted Back And Sloped Arms + Accent Pillows | Rona",
+   "current_price": 1349,
+   "original_price": 1669.99,
+   "sku": "EA-332087812"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Orlen Reclining Sofa",
+   "current_price": 1169.99,
+   "original_price": 1299.99,
+   "sku": "AFHS-8160281"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Whitehaven- Sofa in Sable",
+   "current_price": 1399.99,
+   "original_price": 1999.99,
+   "sku": "AFHS-7741038"
+  },
+  {
+   "id": 0,
+   "merchant": "Ashley",
+   "name": "Ashley Canada IMHome Boneless L Shaped Sofa in Black",
+   "current_price": 999.99,
+   "original_price": null,
+   "sku": "MKP-100718"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Cushioned Linen Sectional Sofa With Lounge Chair - Dark Grey | Rona",
+   "current_price": 975,
+   "original_price": null,
+   "sku": "EA-332080255"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Acme Furniture Acme Mariana Sofa (Motion) In Silver Gray Fabric Silver Gray Fabric Small (Width Under 70\")",
+   "current_price": 2379.97,
+   "original_price": null,
+   "sku": "6000201431090"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Noble House 100\" Extra Large Curved Sectional Sofa,3-Seat Cloud-Like Boucle Couch With High Resilience Foam,white White",
+   "current_price": 852.97,
+   "original_price": null,
+   "sku": "7LIE0H522AAS"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Bestar | Nebula 78-In Queen Murphy Bed With Sofa - White | Rona",
+   "current_price": 2756,
+   "original_price": 3149.99,
+   "sku": "EA-330885061"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Dorel Novogratz Bowen Sectional Sofa, Living Room L Shaped Couch, Grey Blue Medium (Width 70\"- 86\")",
+   "current_price": 899.98,
+   "original_price": null,
+   "sku": "6000202703356"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Homy Casa Chesterfield 3-Seater Sofas Couches, Cloud Grey Grey",
+   "current_price": 1489.97,
+   "original_price": null,
+   "sku": "3E5XKINEMR9E"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Homy Casa Mid-Century Modern Tufted Sofas Couches, Cognac Pu",
+   "current_price": 1135.97,
+   "original_price": 1289.97,
+   "sku": "46QG9FAH23W8"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Homcom | Chenille L-Shaped Sofa Couch With Lounge Chair 120.5-In X 56.3-In X 33.9-In - Grey | Rona",
+   "current_price": 1089,
+   "original_price": null,
+   "sku": "EA-332080336"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Noble House 117.5\" U-Shaped Sectional Sofa,6-Seat Chenille Corner Couch With Cup Holders & Oversized Chaise Lounge,gray Grey",
+   "current_price": 1560.97,
+   "original_price": null,
+   "sku": "7HC1B3HVAHLT"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Brassex Tyler Rhf Sectional Sofa Bed, Urban Grey Grey",
+   "current_price": 2999.97,
+   "original_price": null,
+   "sku": "6000207172211"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Brassex Tyler Lhf Sectional Sofa Bed, Urban Grey Grey",
+   "current_price": 2999.97,
+   "original_price": null,
+   "sku": "6000207173037"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Manhattan Comfort | Sylvia 3-Person Modern 103.5-In White Tweed Upholstered Sofa W/ Accent Pillows, White/Red/Tan | Rona",
+   "current_price": 3144,
+   "original_price": null,
+   "sku": "EA-332083557"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "K-Living Danica High-Grade Leather Sofa In Brown With Usb Outlet, Wireless Charger, Drop Down Tray And Cup Holders",
+   "current_price": 3129.97,
+   "original_price": null,
+   "sku": "6000205694609"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Acme Furniture Acme Valeria Sofa In Mustard Leather Mustard Leather Small (Width Under 70\")",
+   "current_price": 3339.97,
+   "original_price": null,
+   "sku": "6000201434278"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Acme Furniture Acme Valeria Sofa In Watery Leather Watery Leather Small (Width Under 70\")",
+   "current_price": 3339.97,
+   "original_price": null,
+   "sku": "6000201430858"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Acme Furniture Acme Radwan Sofa In Pesto Green Leather Pesto Green Leather Small (Width Under 70\")",
+   "current_price": 3419.97,
+   "original_price": null,
+   "sku": "6000201431705"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Acme Furniture Acme Radwan Sofa In Camel Leather Camel Leather Small (Width Under 70\")",
+   "current_price": 3419.97,
+   "original_price": null,
+   "sku": "6000201432059"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Acme Furniture Acme Helena Sofa In Pearl Gray Leather Pearl Gray Leather Small (Width Under 70\")",
+   "current_price": 3369.97,
+   "original_price": null,
+   "sku": "6000201430558"
+  },
+  {
+   "id": 0,
+   "merchant": "RONA & RONA +",
+   "name": "Deko Living | 6-Piece Grey Metal And Wicker Outdoor Sofa And Sofa Chair Set W/ Table And Cushions | Rona",
+   "current_price": 3999,
+   "original_price": null,
+   "sku": "EA-332076717"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Acme Furniture Acme Narech Sofa W/Swivel In Nutmeg Top Grain Leather Nutmeg Top Grain Leather Small (Width Under 70\")",
+   "current_price": 6039.97,
+   "original_price": null,
+   "sku": "6000201430312"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Acme Furniture Acme Picardy Sofa W/7 Pillows In Fabric & Antique Pearl Fabric & Antique Pearl Small (Width Under 70\")",
+   "current_price": 6319.97,
+   "original_price": null,
+   "sku": "6000201430166"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "K-Living Shannon 3pcs Velour Fabric Sofa Set In Grey With Accent Gold Base (Includes Sofa, Love Seat And A Chair) Grey Large (Width 87\" - 100\")",
+   "current_price": 5259.97,
+   "original_price": null,
+   "sku": "6000204799620"
+  }
+ ]
+}

@@ -1,10 +1,12 @@
 [project]
 name = "deals"
-version = "0.1.0"
+version = "0.2.0"
 description = "Finds the cheapest diapers (and later other baby and household items) near Laura and Joe in Montreal, ranked by unit price, as a phone app."
 requires-python = ">=3.14"
 dependencies = [
     "notes-kit",
+    "pyyaml>=6.0.4",
+    "requests>=2.34.2",
 ]
 
 [project.scripts]
@@ -26,3 +28,8 @@ dirs = ["stores"]
 
 [tool.notes-kit.refs]  # frontmatter field -> note type it must point at ("" = any note)
 related = ""
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

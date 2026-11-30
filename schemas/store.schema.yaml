@@ -1,13 +1,29 @@
-# Frontmatter schema for stores/. Example to adapt: rename fields, add enums, keep type and id first
+# Frontmatter schema for stores/: one note per store or online shop the deals can come from.
 $schema: https://json-schema.org/draft/2020-12/schema
 title: store
 type: object
-required: [type, id, name]
+required: [type, id, name, channels, flipp_names]
 additionalProperties: false
 properties:
   type: {const: store}
   id: {type: string, pattern: "^[a-z0-9-]+$"}
-  name: {type: string}
+  name: {type: string, description: name shown in the app}
+  channels:
+    type: array
+    minItems: 1
+    uniqueItems: true
+    items: {enum: [store, online]}
+    description: store = shop in person, online = delivered
+  flipp_names:
+    type: array
+    items: {type: string}
+    description: Flipp merchant names that mean this store (flyer and online listings). Empty when Flipp doesn't carry it
+  members_only: {type: boolean, description: needs a membership (Costco)}
+  near: {type: string, description: nearest branch to the home landmark, as a public store address}
+  lat: {type: number}
+  lon: {type: number}
+  free_shipping_over: {type: number, description: order total in CAD that ships free without a membership}
+  website: {type: string, format: uri}
   tags: {type: array, items: {type: string}}
   related: {type: array, items: {type: string}, description: ids of related notes}
   added: {type: string, format: date}

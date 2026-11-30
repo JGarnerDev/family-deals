@@ -1,0 +1,1384 @@
+{
+ "items": [
+  {
+   "id": 1055220998,
+   "merchant_name": "Jean Coutu",
+   "name": "HUGGIES Selected products",
+   "current_price": 22.99,
+   "original_price": 32.99,
+   "pre_price_text": null,
+   "post_price_text": "per pack",
+   "sale_story": "RABAIS JUSQU'À 10$",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1055699933,
+   "merchant_name": "Pharmaprix",
+   "name": "HUGGIES Super Boxed Diapers",
+   "current_price": 26.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "PC Optimum DÉPENSEZ 50 $ ET OBTENEZ 10 000 pts, Valeur de 10 $",
+   "valid_from": "2026-11-28T05:00:00+00:00",
+   "valid_to": "2026-12-05T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1055665114,
+   "merchant_name": "Maxi",
+   "name": "COUCHES FORMAT ÉCONO HUGGIES | DIAPERS, N-8, 60-208 UN.",
+   "current_price": 34.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": "+tx",
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1055485766,
+   "merchant_name": "Walmart",
+   "name": "Huggies mega colossal or super econo pack diapers",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "Rollback",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1055485776,
+   "merchant_name": "Walmart",
+   "name": "Huggies wipes",
+   "current_price": 23.94,
+   "original_price": 29.94,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "Rollback",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1054144208,
+   "merchant_name": "Brunet",
+   "name": "HUGGIES Couches sélectionnées",
+   "current_price": 12.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1055485782,
+   "merchant_name": "Walmart",
+   "name": "Huggies wipes",
+   "current_price": 23.94,
+   "original_price": 29.94,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "Rollback",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1055665168,
+   "merchant_name": "Maxi",
+   "name": "lingettes pour bébés",
+   "current_price": 8,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": "+tx",
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1053857180,
+   "merchant_name": "Proxim",
+   "name": "HUGGIES PULL-UPS, GOODNITES Selected training pants",
+   "current_price": 29.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": "ea.",
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1052974771,
+   "merchant_name": "Uniprix",
+   "name": "HUGGIES Lingettes sélectionnées / Selected wipes",
+   "current_price": 22.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": "CH./EA.",
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1050549578,
+   "merchant_name": "EB Games Canada",
+   "name": "Poppy Playtime Huggy Wuggy (Classic)",
+   "current_price": 39.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": null,
+   "valid_from": "2026-10-30T04:00:00+00:00",
+   "valid_to": "2026-12-25T04:59:59+00:00",
+   "_L1": "Toys & Games",
+   "_L2": "Toys"
+  },
+  {
+   "id": 1055665087,
+   "merchant_name": "Maxi",
+   "name": "CULOTTES D'ENTRAÎNEMENT PULL-UPS OU SOUS-VÊTEMENTS DE NUIT GOODNITES HUGGIES, 24-74 UN.",
+   "current_price": 26.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": "+tx",
+   "sale_story": null,
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1055132610,
+   "merchant_name": "Shoppers Drug Mart",
+   "name": "HUGGIES Super Boxed Diapers",
+   "current_price": 26.99,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "PC Optimum DÉPENSEZ 50 $ ET OBTENEZ 10 000 pts, Valeur de 10 $",
+   "valid_from": "2026-11-28T05:00:00+00:00",
+   "valid_to": "2026-12-05T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1055660219,
+   "merchant_name": "Maxi",
+   "name": "LINGETTES POUR BÉBÉS 16X HUGGIES, 560-1152 UN. | BABY WIPES",
+   "current_price": 22.5,
+   "original_price": null,
+   "pre_price_text": null,
+   "post_price_text": "+tx",
+   "sale_story": "Obtenez PC Optimum 4000 pts, Valeur de 4 $",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  },
+  {
+   "id": 1055485761,
+   "merchant_name": "Walmart",
+   "name": "Huggies mega colossal or super econo pack diapers",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "pre_price_text": null,
+   "post_price_text": null,
+   "sale_story": "Rollback",
+   "valid_from": "2026-11-26T05:00:00+00:00",
+   "valid_to": "2026-12-03T04:59:59+00:00",
+   "_L1": "Baby & Toddler",
+   "_L2": "Diapering"
+  }
+ ],
+ "ecom_items": [
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Turn Me Around Organic 3-Piece Set Beige 0-3 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207904814"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Quilted Coveralls Pink 12 Months",
+   "current_price": 3,
+   "original_price": 9,
+   "sku": "6000207904362"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Turn Me Around Organic 3-Piece Set Beige 3 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207905396"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Turn Me Around Organic 3-Piece Set Pink 0-3 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207905355"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Quilted Coveralls Pink 18 Months",
+   "current_price": 3,
+   "original_price": 9,
+   "sku": "6000207903195"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Dino Playwear Organic 3-Piece Set Grey 12 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207904547"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Dino Playwear Organic 3-Piece Set Grey 0-3 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207904333"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Doggo Playwear Organic 3-Piece Set Blue 3 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207904413"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Dino Playwear Organic 3-Piece Set Grey 3 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903951"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear Playwear Organic 3-Piece Set Beige 6 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207905170"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear Playwear Organic 3-Piece Set Beige 12 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207904650"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Flower Playwear Organic 3-Piece Set Grey 18 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903465"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Dino Playwear Organic 3-Piece Set Grey 6 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207904482"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Flower Playwear Organic 3-Piece Set Grey 3 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903928"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Doggo Playwear Organic 3-Piece Set Blue 9 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903213"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Flower Playwear Organic 3-Piece Set Grey 0-3 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207905418"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Flower Playwear Organic 3-Piece Set Grey 6 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903701"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear Playwear Organic 3-Piece Set Beige 6 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903162"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Dino Playwear Organic 3-Piece Set Grey 9 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903335"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Flower Playwear Organic 3-Piece Set Grey 12 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207904774"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Fox Playwear Organic 3-Piece Set Pink 3 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903403"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Fox Playwear Organic 3-Piece Set Pink 6 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903484"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Flower Playwear Organic 3-Piece Set Grey 24 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903753"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear Playwear Organic 3-Piece Set Beige 3 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207905526"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear Playwear Organic 3-Piece Set Beige 0-3 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903201"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Fox Playwear Organic 3-Piece Set Pink 18 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207905405"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear Playwear Organic 3-Piece Set Beige 18 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207905180"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Flower Playwear Organic 3-Piece Set Grey 9 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207905513"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Fox Playwear Organic 3-Piece Set Pink 12 Months",
+   "current_price": 3,
+   "original_price": 15,
+   "sku": "6000207903941"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear 3-Piece Organic Essentials Set Beige 12 Months",
+   "current_price": 3,
+   "original_price": 9,
+   "sku": "6000207904797"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear 3-Piece Organic Essentials Set Beige 6 Months",
+   "current_price": 3,
+   "original_price": 9,
+   "sku": "6000207905302"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Yellow Flower Ribbed 3-Piece Organic Essentials Set Beige 3 Months",
+   "current_price": 3,
+   "original_price": 9,
+   "sku": "6000207904916"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Pink Flower Ribbed 3-Piece Organic Essentials Set Grey 6 Months",
+   "current_price": 3,
+   "original_price": 9,
+   "sku": "6000207903578"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Pink Flower Ribbed 3-Piece Organic Essentials Set Grey 3 Months",
+   "current_price": 3,
+   "original_price": 9,
+   "sku": "6000207904785"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Yellow Flower Ribbed 3-Piece Organic Essentials Set Beige 6 Months",
+   "current_price": 3,
+   "original_price": 9,
+   "sku": "6000207904824"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Pink Flower Ribbed 3-Piece Organic Essentials Set Grey 18 Months",
+   "current_price": 3,
+   "original_price": 9,
+   "sku": "6000207905544"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Pink Flower Ribbed 3-Piece Organic Essentials Set Grey 12 Months",
+   "current_price": 3,
+   "original_price": 9,
+   "sku": "6000207904306"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Pink Flower Ribbed 3-Piece Organic Essentials Set Grey 0-3 Months",
+   "current_price": 3,
+   "original_price": 9,
+   "sku": "6000207903969"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Sherpa Footed Pramsuit Pink 6 Months",
+   "current_price": 9,
+   "original_price": 9.99,
+   "sku": "6000208095823"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Sherpa Footed Pramsuit White 6 Months",
+   "current_price": 9,
+   "original_price": 9.99,
+   "sku": "6000208096408"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Sherpa Footed Pramsuit Pink 3 Months",
+   "current_price": 9.99,
+   "original_price": 14.98,
+   "sku": "6000208096374"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear 3-Piece Organic Essentials Set Beige 3 Months",
+   "current_price": 9,
+   "original_price": 15,
+   "sku": "6000207903799"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear 3-Piece Organic Essentials Set Beige 0-3 Months",
+   "current_price": 9,
+   "original_price": 15,
+   "sku": "6000207903737"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear 3-Piece Organic Essentials Set Beige 24 Months",
+   "current_price": 9,
+   "original_price": 15,
+   "sku": "6000207905501"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Trends International Poppy Playtime - Huggy Wants To Play Wall Poster, 22.375\" X 34\"",
+   "current_price": 10.47,
+   "original_price": null,
+   "sku": "6000208851207"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Funko Pop! Games: Poppy Playtime- Huggy Wuggy Multi",
+   "current_price": 18.38,
+   "original_price": null,
+   "sku": "1OAUJHM9JXV7"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Trends International Poppy Playtime - Huggy Wuggy Feature Series Wall Poster, 22.375\" X 34\"",
+   "current_price": 11.93,
+   "original_price": null,
+   "sku": "6000208851579"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Mid-Season Puffer Jacket Pink 12 Months",
+   "current_price": 11.99,
+   "original_price": 17.98,
+   "sku": "6000208095958"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Colorblocked Heavyweight Puffer Jacket Pink 12 Months",
+   "current_price": 11.99,
+   "original_price": 17.98,
+   "sku": "6000208096311"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Footed Coverall W82 9 Months",
+   "current_price": 13.97,
+   "original_price": null,
+   "sku": "68L2Q4760RS2"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Waffle Sleeper Grey 0-3 Months",
+   "current_price": 13.97,
+   "original_price": null,
+   "sku": "6000207404878"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Footed Coverall W82 3 Months",
+   "current_price": 13.97,
+   "original_price": null,
+   "sku": "66EQ0HDLVEW5"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Footed Coverall W82 0-3 Months",
+   "current_price": 13.97,
+   "original_price": null,
+   "sku": "279LMOJK32NZ"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Mid-Season Puffer Jacket Beige 5t",
+   "current_price": 13.99,
+   "original_price": 20.98,
+   "sku": "6000208096267"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Mid-Season Puffer Jacket Beige 3t",
+   "current_price": 13.99,
+   "original_price": 20.98,
+   "sku": "6000208095397"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Mid-Season Puffer Jacket Beige 4t",
+   "current_price": 13.99,
+   "original_price": 20.98,
+   "sku": "6000208096001"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers Diapers",
+   "current_price": 21.99,
+   "original_price": 34.99,
+   "sku": "L3099360"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Mid-Season Printed Puffer Jacket Pink 12 Months",
+   "current_price": 11.99,
+   "original_price": 17.98,
+   "sku": "6000208095916"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Mid-Season Puffer Jacket Beige 18 Months",
+   "current_price": 17.98,
+   "original_price": 29.97,
+   "sku": "6000208096350"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Colorblocked Heavyweight Puffer Jacket Pink 2t",
+   "current_price": 15.99,
+   "original_price": 23.98,
+   "sku": "6000208096044"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Mid-Season Puffer Jacket Pink 18 Months",
+   "current_price": 17.98,
+   "original_price": 29.97,
+   "sku": "6000208095696"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Mid-Season Puffer Jacket Blue 4t",
+   "current_price": 20.98,
+   "original_price": 34.97,
+   "sku": "6000208095864"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Flower Jacquard Pram Coveralls Pink Newborn",
+   "current_price": 24.97,
+   "original_price": null,
+   "sku": "6000207963877"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Mid-Season Printed Puffer Jacket Pink 18 Months",
+   "current_price": 17.98,
+   "original_price": 29.97,
+   "sku": "6000208095761"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Dino Playwear Organic 3-Piece Set Grey 24 Months",
+   "current_price": 15,
+   "original_price": 19,
+   "sku": "6000207903210"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies® Bear Playwear Organic 3-Piece Set Beige 24 Months",
+   "current_price": 15,
+   "original_price": 19,
+   "sku": "6000207903734"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Little Swimmers â Disposable Swim Pants",
+   "current_price": 12.99,
+   "original_price": 17.49,
+   "sku": "L7790736"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Little Snugglers Baby Diapers",
+   "current_price": 12.99,
+   "original_price": 18.99,
+   "sku": "L0367513"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Little Swimmers â Disposable Swim Pants",
+   "current_price": 12.99,
+   "original_price": 17.49,
+   "sku": "L7790710"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Little Swimmers â Disposable Swim Pants",
+   "current_price": 12.99,
+   "original_price": 17.49,
+   "sku": "L7790728"
+  },
+  {
+   "id": 0,
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers Baby Diapers Jumbo Pack | 3",
+   "current_price": 13,
+   "original_price": 19.96,
+   "sku": "172177"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Little Snugglers Baby Diapers",
+   "current_price": 12.99,
+   "original_price": 18.99,
+   "sku": "L0367521"
+  },
+  {
+   "id": 0,
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers Jumbo Pack | 3",
+   "current_price": 13,
+   "original_price": 19.99,
+   "sku": "253751"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Little Snugglers Baby Diapers",
+   "current_price": 12.99,
+   "original_price": 18.99,
+   "sku": "L0367495"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Sizes Nb-6 Beige",
+   "current_price": 15.97,
+   "original_price": null,
+   "sku": "6000207846656"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Sizes Nb-6 Beige",
+   "current_price": 15.97,
+   "original_price": null,
+   "sku": "6000207846095"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Sizes Nb-6 Beige",
+   "current_price": 15.97,
+   "original_price": null,
+   "sku": "6000207845890"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Sizes Nb-6 Beige",
+   "current_price": 15.97,
+   "original_price": null,
+   "sku": "6000207845715"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers HuggFit 360Â° Diapers",
+   "current_price": 21.99,
+   "original_price": 34.99,
+   "sku": "L3099335"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers HuggFit 360Â° Diapers",
+   "current_price": 21.99,
+   "original_price": 34.99,
+   "sku": "L3099353"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers HuggFit 360Â° Diapers",
+   "current_price": 21.99,
+   "original_price": 34.99,
+   "sku": "L3099327"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers HuggFit 360Â° Diapers",
+   "current_price": 21.99,
+   "original_price": 34.99,
+   "sku": "L3433328"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Sunshine Crossbody Bag Black",
+   "current_price": 29.97,
+   "original_price": null,
+   "sku": "5B74OSCFLWG3"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Sunshine Diaper Bag Pink",
+   "current_price": 59.97,
+   "original_price": null,
+   "sku": "586PL582AZXE"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Size 3 (16-28 Lbs), 168 Count -",
+   "current_price": 61.97,
+   "original_price": null,
+   "sku": "5DYJVDRV4890"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Overnites Nighttime Baby Diapers, Size 3 (16-28 Lbs), 66 Count Navy",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000202667844"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Snug & Dry Baby Diapers, Size 8 (45+ Lbs), 80 Count White",
+   "current_price": 42.97,
+   "original_price": null,
+   "sku": "6000208735176"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Snug & Dry Baby Diapers, Size 7 (31-48 Lbs), 88 Count White",
+   "current_price": 42.97,
+   "original_price": null,
+   "sku": "6000208735507"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Size Nb-6, 84-42 Count Beige",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000208736090"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Size Nb-6, 84-42 Count Beige",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000208734896"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers- Size 1, 84 Count. Beige",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000208734999"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Size Nb-6, 84-42 Count Beige",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000208735591"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Size Nb-6, 84-42 Count Beige",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000208736097"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Overnites Nighttime Baby Diapers, Size 5 (27+ Lbs), 50 Count Navy",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000202667850"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Overnites Nighttime Baby Diapers, Size 4 (22-37 Lbs), 58 Count Navy",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000202667847"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Overnites Nighttime Baby Diapers, Size 7 (41+ Lbs), 36 Count Navy",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000208735670"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Overnites Nighttime Baby Diapers, Size 6 (35+ Lbs), 42 Count Navy",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000202667853"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Size 6 (35+ Lbs), 108 Count -",
+   "current_price": 61.97,
+   "original_price": null,
+   "sku": "583BA6NBYU46"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Size 2 (12-18 Lbs), 192 Count -",
+   "current_price": 61.97,
+   "original_price": null,
+   "sku": "2PXH26NU3NRC"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Size 2 (12-18 Lbs), 74 Count Beige",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000208734783"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Size 4 (22-37 Lbs), 150 Count -",
+   "current_price": 61.97,
+   "original_price": null,
+   "sku": "6OZUY6BIYS90"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Special Delivery Hypoallergenic Baby Diapers, Size 2, 64 Ct White Size 1",
+   "current_price": 29.97,
+   "original_price": null,
+   "sku": "6000204835008"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Size 1 (8-14 Lbs), 168 Ct Red",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "sku": "6000204833399"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Overnites Nighttime Baby Diapers, Size 7 (41+ Lbs), 60 Count White",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "sku": "6000206282827"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Swimmers Disposable Swim Diapers, Size 3 (16-26 Lbs), 40 Ct Blue",
+   "current_price": 25.98,
+   "original_price": null,
+   "sku": "3GRR8ZGJ2QKP"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Size Preemie (Up To 6 Lbs), 30 Ct White",
+   "current_price": 15.97,
+   "original_price": null,
+   "sku": "207610"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Swimmers Disposable Swim Diapers, Size 5-6 (32+ Lbs), 17 Ct White",
+   "current_price": 15.97,
+   "original_price": null,
+   "sku": "207525"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Size Newborn (Up To 10 Lbs), 84 Ct Red",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000199406839"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Size 2 (12-18 Lbs), 148 Ct Red",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "sku": "6000204833928"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Size 1 (8-14 Lbs), 32 Count White",
+   "current_price": 15.97,
+   "original_price": null,
+   "sku": "6000199405488"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Swimmers Disposable Swim Diapers, Size 3 (16-26 Lbs), 20 Ct White",
+   "current_price": 15.97,
+   "original_price": null,
+   "sku": "207523"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Size 2 (12-18 Lbs), 84 Count Red",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000199404778"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Size 1 (8-14 Lbs), 96 Count Red",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000199405315"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Overnites Nighttime Baby Diapers, Size 5 (27+ Lbs), 88 Count White",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "sku": "6000204834505"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Newborn Diapers, Size Newborn (6-9 Lbs), 180 Count -",
+   "current_price": 61.97,
+   "original_price": null,
+   "sku": "2LL4T9PBH5Z3"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Swimmers Disposable Swim Diapers, Size 5-6 (32+ Lbs), 34 Count Blue",
+   "current_price": 25.98,
+   "original_price": null,
+   "sku": "6O478OOHVWUE"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Pull-Ups Skin Essentials Boys Training Pants - Disney Toy Story",
+   "current_price": 24.99,
+   "original_price": 34.99,
+   "sku": "L2649140"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Pull-Ups Skin Essentials Girl's Training Pants - Disney Frozen",
+   "current_price": 24.99,
+   "original_price": 34.99,
+   "sku": "L2649132"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Skin Essentials Baby Diapers, Size 1 (8-14 Lbs), 204 Count White",
+   "current_price": 61.97,
+   "original_price": null,
+   "sku": "1NC1A14HYLF0"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Snug & Dry Baby Diapers, Size 3 (16-26 Lbs), 168 Count White",
+   "current_price": 42.97,
+   "original_price": null,
+   "sku": "6000208736094"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Pull-Ups Skin Essentials Boys Training Pants - Disney Toy Story",
+   "current_price": 24.99,
+   "original_price": 34.99,
+   "sku": "L2649181"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Pull-Ups Skin Essentials Boys Training Pants - Disney Toy Story",
+   "current_price": 24.99,
+   "original_price": 34.99,
+   "sku": "L2649155"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers,econo Pack Size 3 (16-28 Lbs), 168 Count Red",
+   "current_price": 43.97,
+   "original_price": 51.97,
+   "sku": "6000208735037"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Snug & Dry Baby Diapers, Size 3 (16-26 Lbs), 198 Count White",
+   "current_price": 49.94,
+   "original_price": null,
+   "sku": "35XKEYMO1S7B"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Pull-Ups Skin Essentials Girl's Training Pants - Disney Frozen",
+   "current_price": 24.99,
+   "original_price": 34.99,
+   "sku": "L2649173"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Swimmers Disposable Swim Diapers, Size 4 (24-34 Lbs), 36 Count Blue",
+   "current_price": 25.98,
+   "original_price": null,
+   "sku": "4V1C7TY4TWC4"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Snug & Dry Baby Diapers, Size 6 (28-44 Lbs), 112 Count White",
+   "current_price": 42.97,
+   "original_price": null,
+   "sku": "6000208734932"
+  },
+  {
+   "id": 0,
+   "merchant": "London Drugs",
+   "name": "Huggies Pull-Ups Skin Essentials Girl's Training Pants - Disney Frozen",
+   "current_price": 24.99,
+   "original_price": 34.99,
+   "sku": "L2649148"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Econo Pack, Size 3, Count 168 Red",
+   "current_price": 43.97,
+   "original_price": 51.97,
+   "sku": "6000208736388"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers, Giga Pack, Sizes 6, 50 Count Red",
+   "current_price": 32.98,
+   "original_price": null,
+   "sku": "6000202665495"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers, Mega Colossal Pack, Size 3 (16-28 Lbs), 136 Count White",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "sku": "6000204833826"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Size Newborn (Up To 10 Lbs), 144 Ct Red",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "sku": "6000207415827"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Size Newborn (Up To 10 Lbs), 31 Count White",
+   "current_price": 15.97,
+   "original_price": null,
+   "sku": "6000199406638"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers, Mega Colossal Pack, Size 8, 62 Count Red",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "sku": "6000207416373"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Econo Pack, Size 1, Count 198 Red",
+   "current_price": 43.97,
+   "original_price": 51.97,
+   "sku": "6000208798725"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Econo Pack, Size 5, Count 132 Red",
+   "current_price": 43.97,
+   "original_price": 51.97,
+   "sku": "6000208735780"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers, Mega Colossal Pack, Size 7 (41+ Lbs), 68 Count White",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "sku": "6000202667841"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers, Mega Colossal Pack, Size 4 (22-37 Lbs), 120 Count White",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "sku": "6000204834212"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers ,mega Colossal Pack , Size 6 (35+ Lbs), 84 Count White",
+   "current_price": 34.97,
+   "original_price": 41.97,
+   "sku": "6000204833533"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Econo Pack, Size 1-6, Count 108-198 Red",
+   "current_price": 43.97,
+   "original_price": 51.97,
+   "sku": "6000208735358"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Econo Pack, Size 2, Count 186 Red",
+   "current_price": 43.97,
+   "original_price": 51.97,
+   "sku": "6000208736180"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Miabella Freshwater Cultured Pearl And Diamond Accent Sterling Silver Infinity Huggie Earrings White",
+   "current_price": 94.99,
+   "original_price": 109.99,
+   "sku": "6000205215581"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Miabella Freshwater Cultured Pearl And 1-1/2 Carat T.G.W. White Topaz Sterling Silver Huggie Dangle Earrings White",
+   "current_price": 199.99,
+   "original_price": null,
+   "sku": "6000205216638"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Miabella Tahitian Cultured Pearl 14k White Gold Huggie Drop Earrings",
+   "current_price": 359.99,
+   "original_price": null,
+   "sku": "6000204142620"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Miabella Black Tahitian Cultured Pearl And Diamond Accent Sterling Silver Infinity Huggie Earrings White",
+   "current_price": 186.99,
+   "original_price": 219.99,
+   "sku": "6000205216062"
+  },
+  {
+   "id": 0,
+   "merchant": "Walmart",
+   "name": "Miabella Tahitian Cultured Pearl And Diamond Accent Sterling Silver Huggie Dangle Earrings White",
+   "current_price": 224.99,
+   "original_price": null,
+   "sku": "6000205215484"
+  }
+ ]
+}

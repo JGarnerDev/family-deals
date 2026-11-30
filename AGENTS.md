@@ -27,6 +27,7 @@ Notes in `stores/`: ids are lowercase-kebab and equal the filename. Frontmatter 
 ## Commands
 
 - **Use `uv run deals` before reading many files.** If a data question will recur, add a command for it. Commands print plain text.
+- **Deals:** `uv run deals refresh` (fetch Flipp, write `app/public/data/deals.json`; `--from DIR` reads saved responses), `uv run deals best [--size N]`. Tests: `uv run pytest`.
 - **Long-running processes go through `node scripts/run.ts`:** `up <server>` starts a dev server or reuses the running one, `job <name> -- <args>` runs a long job unless it's already running, `list` shows what's running, `stop <name>` stops one. A hook blocks direct starts and, when the session ends, stops the servers it started (`up <server> --keep` survives). A new server or job goes in `scripts/run.json` with a fixed port and a guard pattern; test with `node --test scripts/run.test.ts`.
 - **An app starts with `npm run app`:** its server is named `app` in `run.json`, and `package.json` has `"app": "node scripts/run.ts up app"` as the only start script (no `dev`, `preview` or `start`). The server's `command` calls vite directly, never an npm script that comes back to `run.ts`; the guard blocks `npx vite` with `use: "npm run app"`.
 

@@ -1,6 +1,6 @@
 # Family Deals plan
 
-**Status (2026-11-29):** P0 done (scaffolded). Next is P1. Wireframes: [`wireframes.html`](wireframes.html) (also published as a private artifact: <https://claude.ai/artifact/5FzCgc2tGS6x5d7ofjBLcs>).
+**Status (2026-11-30):** P1 done (`uv run deals refresh`, `uv run deals best`). Next is P2. Wireframes: [`wireframes.html`](wireframes.html) (also published as a private artifact: <https://claude.ai/artifact/5FzCgc2tGS6x5d7ofjBLcs>).
 
 ## Goal
 

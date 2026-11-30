@@ -1,0 +1,15 @@
+# Laura and Joe's shopping profile. This repo is public: landmarks only, never a street address.
+home:
+  landmark: Sherbrooke metro station, Montreal
+  lat: 45.5189
+  lon: -73.5683
+# Flipp needs a full postal code; this one is the ITHQ, the public building above the station.
+postal_code: H2X 3P1
+max_km: 10
+# Baby due 2026-12-25. `sizes: auto` suggests sizes from the due date; a list such as [N, 1] overrides it.
+due_date: 2026-12-25
+sizes: auto
+brands: all
+memberships:
+  costco: unknown  # yes | no | unknown. Costco is always shown, tagged "members only"
+  amazon_prime: false

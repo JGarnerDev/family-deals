@@ -27,6 +27,8 @@ def validate(root: Path = ROOT) -> tuple[dict, list]:
             *cfg.exclude,
             *(Path(d).parts[0] for d in cfg.dirs),
             ".claude",
+            ".pytest_cache",
+            "data",
             "templates",
             "tasks",
         ],
