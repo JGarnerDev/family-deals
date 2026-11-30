@@ -2,7 +2,7 @@
 
 An index: one line per open item, each linking its notes in `tasks/`. Claude removes items once done and keeps **Next** true (hub `PREFERENCES.md`, Task list).
 
-**Next:** first `npm run deploy`, enable GitHub Pages, install the app on Laura and Joe's phones ([`tasks/plan/`](tasks/plan/TODO.md)).
+**Next:** install the live app on Laura and Joe's phones ([`tasks/plan/`](tasks/plan/TODO.md)).
 
 ## Open
 

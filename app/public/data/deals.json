@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T00:08:20-05:00",
+ "updated_at": "2026-11-30T09:06:11-05:00",
  "due_date": "2026-12-25",
  "sizes": [
   "N",
@@ -168,6 +168,28 @@
    "flags": []
   },
   {
+   "id": "570aef0f87",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies Snug & Dry Baby Diapers, Size 2 (12-18 Lbs), 186 Count White",
+   "brand": "Huggies",
+   "line": "Snug & Dry",
+   "sizes": [
+    "2"
+   ],
+   "count_min": 186,
+   "count_max": 186,
+   "price": 34.97,
+   "original_price": 41.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 18.8,
+   "cents_max": 18.8,
+   "flags": []
+  },
+  {
    "id": "ecff04882a",
    "source": "online",
    "store_id": "walmart",
@@ -204,28 +226,6 @@
    "count_max": 168,
    "price": 34.97,
    "original_price": 41.97,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 20.8,
-   "cents_max": 20.8,
-   "flags": []
-  },
-  {
-   "id": "42c9e0abd7",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 1, Carton, 168 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "1"
-   ],
-   "count_min": 168,
-   "count_max": 168,
-   "price": 34.88,
-   "original_price": null,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -275,28 +275,6 @@
    "valid_to": "",
    "cents_min": 22.2,
    "cents_max": 22.2,
-   "flags": []
-  },
-  {
-   "id": "9d47049857",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 4, Mega Carton, 180 Count Multi-Color Size 4",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "4"
-   ],
-   "count_min": 180,
-   "count_max": 180,
-   "price": 41.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 23.3,
-   "cents_max": 23.3,
    "flags": []
   },
   {
@@ -410,28 +388,6 @@
    "flags": []
   },
   {
-   "id": "000f2269a2",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 1, Small Carton, 80 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "1"
-   ],
-   "count_min": 80,
-   "count_max": 80,
-   "price": 19.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 24.9,
-   "cents_max": 24.9,
-   "flags": []
-  },
-  {
    "id": "69d2f711bc",
    "source": "online",
    "store_id": "walmart",
@@ -520,28 +476,6 @@
    "flags": []
   },
   {
-   "id": "bee97bf6e2",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 3, Carton, 136 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "3"
-   ],
-   "count_min": 136,
-   "count_max": 136,
-   "price": 34.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 25.6,
-   "cents_max": 25.6,
-   "flags": []
-  },
-  {
    "id": "83a83c360e",
    "source": "online",
    "store_id": "walmart",
@@ -586,6 +520,28 @@
    "flags": []
   },
   {
+   "id": "4817a64a12",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies Little Snugglers Baby Diapers, Size 3 (16-28 Lbs), 136 Ct White",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 136,
+   "count_max": 136,
+   "price": 34.97,
+   "original_price": 41.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 25.7,
+   "cents_max": 25.7,
+   "flags": []
+  },
+  {
    "id": "5d13c86fc1",
    "source": "online",
    "store_id": "walmart",
@@ -605,28 +561,6 @@
    "valid_to": "",
    "cents_min": 25.8,
    "cents_max": 25.8,
-   "flags": []
-  },
-  {
-   "id": "8bb99811f0",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Baby Diapers,econo Pack Size 3 (16-28 Lbs), 168 Count Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "3"
-   ],
-   "count_min": 168,
-   "count_max": 168,
-   "price": 43.97,
-   "original_price": 51.97,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 26.2,
-   "cents_max": 26.2,
    "flags": []
   },
   {
@@ -674,28 +608,6 @@
    "flags": []
   },
   {
-   "id": "80e9684642",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 2, Small Carton, 72 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "2"
-   ],
-   "count_min": 72,
-   "count_max": 72,
-   "price": 19.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 27.6,
-   "cents_max": 27.6,
-   "flags": []
-  },
-  {
    "id": "830bac2a67",
    "source": "online",
    "store_id": "walmart",
@@ -737,28 +649,6 @@
    "valid_to": "",
    "cents_min": 27.8,
    "cents_max": 27.8,
-   "flags": []
-  },
-  {
-   "id": "dca6469f75",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 4, Carton, 124 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "4"
-   ],
-   "count_min": 124,
-   "count_max": 124,
-   "price": 34.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 28.1,
-   "cents_max": 28.1,
    "flags": []
   },
   {
@@ -825,50 +715,6 @@
    "valid_to": "2026-12-03",
    "cents_min": 29.2,
    "cents_max": 29.2,
-   "flags": []
-  },
-  {
-   "id": "5594b0aa21",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Newborn Diapers, Size N, Carton, 68 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "N"
-   ],
-   "count_min": 68,
-   "count_max": 68,
-   "price": 19.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 29.2,
-   "cents_max": 29.2,
-   "flags": []
-  },
-  {
-   "id": "941b9160bf",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Baby Diapers, Econo Pack, Size 4 (22-37 Lbs), 150 Count Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 150,
-   "count_max": 150,
-   "price": 43.97,
-   "original_price": 51.97,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 29.3,
-   "cents_max": 29.3,
    "flags": []
   },
   {
@@ -960,28 +806,6 @@
    "flags": []
   },
   {
-   "id": "2c6f7ff900",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Skin Essentials Baby Diapers, Size 1 (8-14 Lbs), 204 Count White",
-   "brand": "Huggies",
-   "line": "Skin Essentials",
-   "sizes": [
-    "1"
-   ],
-   "count_min": 204,
-   "count_max": 204,
-   "price": 61.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 30.4,
-   "cents_max": 30.4,
-   "flags": []
-  },
-  {
    "id": "dd5b5f4ad2",
    "source": "online",
    "store_id": "walmart",
@@ -1048,50 +872,6 @@
    "flags": []
   },
   {
-   "id": "c0f5ea7811",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 3, Small Carton, 64 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "3"
-   ],
-   "count_min": 64,
-   "count_max": 64,
-   "price": 19.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 31.1,
-   "cents_max": 31.1,
-   "flags": []
-  },
-  {
-   "id": "a561246f1e",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 5, Carton, 112 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "5"
-   ],
-   "count_min": 112,
-   "count_max": 112,
-   "price": 34.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 31.1,
-   "cents_max": 31.1,
-   "flags": []
-  },
-  {
    "id": "607c58218a",
    "source": "online",
    "store_id": "walmart",
@@ -1111,50 +891,6 @@
    "valid_to": "",
    "cents_min": 31.6,
    "cents_max": 31.6,
-   "flags": []
-  },
-  {
-   "id": "d938e81c39",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Skin Essentials Baby Diapers, Size 2 (12-18 Lbs), 192 Count -",
-   "brand": "Huggies",
-   "line": "Skin Essentials",
-   "sizes": [
-    "2"
-   ],
-   "count_min": 192,
-   "count_max": 192,
-   "price": 61.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 32.3,
-   "cents_max": 32.3,
-   "flags": []
-  },
-  {
-   "id": "323886e63d",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Baby Diapers, Econo Pack, Size 5 (27+ Lbs), 132 Count Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 132,
-   "count_max": 132,
-   "price": 43.97,
-   "original_price": 51.97,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 33.3,
-   "cents_max": 33.3,
    "flags": []
   },
   {
@@ -1199,6 +935,28 @@
    "valid_to": "",
    "cents_min": 33.3,
    "cents_max": 33.3,
+   "flags": []
+  },
+  {
+   "id": "7cc09bce48",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers, Mega Colossal Pack, Size 5 (27+ Lbs), 104 Count White",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 104,
+   "count_max": 104,
+   "price": 34.97,
+   "original_price": 41.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 33.6,
+   "cents_max": 33.6,
    "flags": []
   },
   {
@@ -1356,28 +1114,6 @@
    "flags": []
   },
   {
-   "id": "7fde758beb",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 6, Carton, 100 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "6"
-   ],
-   "count_min": 100,
-   "count_max": 100,
-   "price": 34.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 34.9,
-   "cents_max": 34.9,
-   "flags": []
-  },
-  {
    "id": "40e6ccee37",
    "source": "online",
    "store_id": "walmart",
@@ -1463,28 +1199,6 @@
    "valid_to": "",
    "cents_min": 36.1,
    "cents_max": 36.1,
-   "flags": []
-  },
-  {
-   "id": "7dd9ce9008",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Skin Essentials Baby Diapers, Size 3 (16-28 Lbs), 168 Count -",
-   "brand": "Huggies",
-   "line": "Skin Essentials",
-   "sizes": [
-    "3"
-   ],
-   "count_min": 168,
-   "count_max": 168,
-   "price": 61.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 36.9,
-   "cents_max": 36.9,
    "flags": []
   },
   {
@@ -1730,28 +1444,6 @@
    "flags": []
   },
   {
-   "id": "f2ea287f82",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Snug & Dry Baby Diapers, Size 5 (27+ Lbs), 84 Count Light Blue",
-   "brand": "Huggies",
-   "line": "Snug & Dry",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 84,
-   "count_max": 84,
-   "price": 32.98,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 39.3,
-   "cents_max": 39.3,
-   "flags": []
-  },
-  {
    "id": "5213c0868f",
    "source": "online",
    "store_id": "walmart",
@@ -1809,28 +1501,6 @@
    "count_min": 186,
    "count_max": 186,
    "price": 73.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 39.8,
-   "cents_max": 39.8,
-   "flags": []
-  },
-  {
-   "id": "6dee4bd3e1",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 5, Small Carton, 50 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "5"
-   ],
-   "count_min": 50,
-   "count_max": 50,
-   "price": 19.88,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
@@ -1906,13 +1576,13 @@
    "flags": []
   },
   {
-   "id": "636e2aa675",
+   "id": "70d9adb62e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
-   "name": "Huggies Little Movers Baby Diapers, Econo Pack, Size 6 (35+ Lbs), 108 Count Red",
+   "name": "Huggies Little Snugglers Baby Diapers, Econo Pack, Size 6, 108 Count Red",
    "brand": "Huggies",
-   "line": "Little Movers",
+   "line": "Little Snugglers",
    "sizes": [
     "6"
    ],
@@ -1947,28 +1617,6 @@
    "valid_to": "",
    "cents_min": 40.7,
    "cents_max": 40.7,
-   "flags": []
-  },
-  {
-   "id": "88c044361b",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Skin Essentials Baby Diapers, Size 4 (22-37 Lbs), 150 Count -",
-   "brand": "Huggies",
-   "line": "Skin Essentials",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 150,
-   "count_max": 150,
-   "price": 61.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 41.3,
-   "cents_max": 41.3,
    "flags": []
   },
   {
@@ -2035,28 +1683,6 @@
    "valid_to": "",
    "cents_min": 41.6,
    "cents_max": 41.6,
-   "flags": []
-  },
-  {
-   "id": "c7af83da46",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Baby Diapers, Giga Pack,size 3 (16-28 Lbs), 76 Count Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "3"
-   ],
-   "count_min": 76,
-   "count_max": 76,
-   "price": 32.98,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 43.4,
-   "cents_max": 43.4,
    "flags": []
   },
   {
@@ -2214,28 +1840,6 @@
    "flags": []
   },
   {
-   "id": "b41da28ab1",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Skin Essentials Baby Diapers, Size 2 (12-18 Lbs), 74 Count Beige",
-   "brand": "Huggies",
-   "line": "Skin Essentials",
-   "sizes": [
-    "2"
-   ],
-   "count_min": 74,
-   "count_max": 74,
-   "price": 32.98,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 44.6,
-   "cents_max": 44.6,
-   "flags": []
-  },
-  {
    "id": "9c6b2402b4",
    "source": "online",
    "store_id": "walmart",
@@ -2277,28 +1881,6 @@
    "valid_to": "",
    "cents_min": 45.1,
    "cents_max": 45.1,
-   "flags": []
-  },
-  {
-   "id": "21925c467d",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 6, Small Carton, 44 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "6"
-   ],
-   "count_min": 44,
-   "count_max": 44,
-   "price": 19.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 45.2,
-   "cents_max": 45.2,
    "flags": []
   },
   {
@@ -2434,28 +2016,6 @@
    "flags": []
   },
   {
-   "id": "95ceaf0aad",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 7, Small Carton, 40 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "7"
-   ],
-   "count_min": 40,
-   "count_max": 40,
-   "price": 19.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 49.7,
-   "cents_max": 49.7,
-   "flags": []
-  },
-  {
    "id": "337ae60d3b",
    "source": "online",
    "store_id": "walmart",
@@ -2475,50 +2035,6 @@
    "valid_to": "",
    "cents_min": 49.9,
    "cents_max": 49.9,
-   "flags": []
-  },
-  {
-   "id": "c4a35b40e8",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Baby Diapers, Econo Pack Size 7 (41+ Lbs), 88 Count Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "7"
-   ],
-   "count_min": 88,
-   "count_max": 88,
-   "price": 43.97,
-   "original_price": 51.97,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 50.0,
-   "cents_max": 50.0,
-   "flags": []
-  },
-  {
-   "id": "bbc4bea112",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Baby Diapers, Giga Pack, Size 4 (22-37 Lbs), 66 Ct Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 66,
-   "count_max": 66,
-   "price": 32.98,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 50.0,
-   "cents_max": 50.0,
    "flags": []
   },
   {
@@ -2602,28 +2118,6 @@
    "count_max": 58,
    "price": 28.98,
    "original_price": 33.98,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 50.0,
-   "cents_max": 50.0,
-   "flags": []
-  },
-  {
-   "id": "3266e46a06",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Diapers, Winter Cocomelon Print, Size 6, 16 Count Multicolour",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "6"
-   ],
-   "count_min": 16,
-   "count_max": 16,
-   "price": 8.0,
-   "original_price": null,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -3028,50 +2522,6 @@
    "flags": []
   },
   {
-   "id": "5dd610ae42",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Skin Essentials Baby Diapers, Size 6 (35+ Lbs), 108 Count -",
-   "brand": "Huggies",
-   "line": "Skin Essentials",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 108,
-   "count_max": 108,
-   "price": 61.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 57.4,
-   "cents_max": 57.4,
-   "flags": []
-  },
-  {
-   "id": "102d450a71",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Baby Diapers,econo Pack Size 8 (46+ Lbs), 76 Count Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "8"
-   ],
-   "count_min": 76,
-   "count_max": 76,
-   "price": 43.97,
-   "original_price": 51.97,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 57.9,
-   "cents_max": 57.9,
-   "flags": []
-  },
-  {
    "id": "0210812042",
    "source": "online",
    "store_id": "walmart",
@@ -3355,28 +2805,6 @@
    "valid_to": "",
    "cents_min": 65.9,
    "cents_max": 65.9,
-   "flags": []
-  },
-  {
-   "id": "a61dc1381f",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Baby Diapers, Giga Pack, Sizes 6, 50 Count Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 50,
-   "count_max": 50,
-   "price": 32.98,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 66.0,
-   "cents_max": 66.0,
    "flags": []
   },
   {
@@ -4144,6 +3572,236 @@
    ]
   },
   {
+   "id": "0365eb6d74",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 14.39,
+   "original_price": 17.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "6a37025ed6",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers Baby Diapers Jumbo Pack | 4",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 14.44,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "1c1abc92e7",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers Baby Diapers Jumbo Pack | 6",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 14.44,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "e9512f257d",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers Jumbo Pack | 1",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 14.44,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "995615cec6",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers Jumbo Pack | 1",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 14.44,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "81511b61ba",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers Jumbo Pack | 2",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 14.44,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "cf8929de7c",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers Jumbo Pack | 3",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 14.44,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "ae0a328fa7",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers Jumbo Pack | 4",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 14.44,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "244d6d4433",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers Jumbo Pack | 5",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 14.44,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "21fbef0e92",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers Jumbo Pack | 6",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 14.44,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
    "id": "db7af0bdca",
    "source": "online",
    "store_id": "walmart",
@@ -4171,6 +3829,145 @@
    "cents_max": null,
    "flags": [
     "count unclear"
+   ]
+  },
+  {
+   "id": "01c2704f4c",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers Baby Diapers Jumbo Pack | 5",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 15.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "c1e0c3d406",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers Jumbo Pack | 2",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 15.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "74b657cb79",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers Jumbo Pack | Newborn",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [
+    "N"
+   ],
+   "count_min": null,
+   "count_max": null,
+   "price": 15.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear"
+   ]
+  },
+  {
+   "id": "1665885cd5",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies OverNites Baby Diapers | 4",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 15.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "508bb287d3",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies OverNites Baby Diapers | 5",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 15.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "c1bf036c92",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies OverNites Baby Diapers | 6",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 15.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
    ]
   },
   {
@@ -4764,30 +4561,6 @@
    ]
   },
   {
-   "id": "24a7595771",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Special Delivery Hypoallergenic Baby Diapers, Size 2, 64 Ct White Size 1",
-   "brand": "Huggies",
-   "line": "Special Delivery",
-   "sizes": [
-    "1"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 29.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
    "id": "f61951ef5c",
    "source": "online",
    "store_id": "walmart",
@@ -4809,6 +4582,398 @@
    "cents_max": null,
    "flags": [
     "count unclear"
+   ]
+  },
+  {
+   "id": "85ff0dba96",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers Baby Diapers | 3",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "c4a62de59f",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers Baby Diapers | 4",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "035dbb8938",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers Baby Diapers | 5",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "f2c6e0583e",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers Baby Diapers | 6",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "9417f7f641",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers Baby Diapers | 7",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "3b31ec8f05",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers HuggFit 360 Baby Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "cfc26af108",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers HuggFit 360 Baby Diapers | 4",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "3432b27b3c",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers HuggFit 360 Baby Diapers | 5",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "9b334e9d33",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers | 1",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "d3f2973b8a",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers | 2",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "8eb82716f8",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers | 3",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "78c108d376",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers | Newborn",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [
+    "N"
+   ],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear"
+   ]
+  },
+  {
+   "id": "1701a3279c",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers | 3",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "ad267ae9ac",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers | 4",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "b4a47b8aec",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers | 5",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "64645f17fa",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers | 6",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "2c5c06b017",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers | 7",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 33.14,
+   "original_price": 38.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
    ]
   },
   {

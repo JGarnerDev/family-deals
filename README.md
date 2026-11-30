@@ -12,7 +12,7 @@ Finds the cheapest diapers (and later other baby and household items) near Laura
 
 ## Current state
 
-P1 done 2026-11-30: `uv run deals refresh` fetches Flipp flyers and online listings near Sherbrooke metro (postal code in `profile.yaml`) and writes `app/public/data/deals.json`; `uv run deals best [--size N]` prints the cheapest ¢/diaper. Hand prices (Costco, Amazon) go in `prices/regular.csv`. P2 app built 2026-11-30 (not yet deployed): Best now, Deal, Compare and Setup screens, installable PWA, `npm run deploy` to GitHub Pages. The plan and wireframes are in [`tasks/plan/`](tasks/plan/PLAN.md). For Laura and Joe (Android, near Sherbrooke metro), hosted on GitHub Pages.
+P1 done 2026-11-30: `uv run deals refresh` fetches Flipp flyers and online listings near Sherbrooke metro (postal code in `profile.yaml`) and writes `app/public/data/deals.json`; `uv run deals best [--size N]` prints the cheapest ¢/diaper. Hand prices (Costco, Amazon) go in `prices/regular.csv`. P2 app live 2026-11-30 at <https://jgarnerdev.github.io/family-deals/>: Best now, Deal, Compare and Setup screens, installable PWA, `npm run deploy` to GitHub Pages. The plan and wireframes are in [`tasks/plan/`](tasks/plan/PLAN.md). For Laura and Joe (Android, near Sherbrooke metro), hosted on GitHub Pages.
 
 ## How to resume
 
