@@ -2,6 +2,12 @@
 
 Newest first. Bump rules are in `AGENTS.md` (Git, Versioning).
 
+## 0.4.0 — 2026-12-02
+
+### Added
+
+- `scripts/run.ts` (the hub starter's copy): `job <name> --detach -- <args>` runs a long job in the background, logging to `.run/<name>.log`; it survives a Claude Code restart and records its exit code. `wait <name>` blocks until it ends, then prints the exit code and the log's tail
+
 ## 0.3.0 — 2026-11-30
 
 ### Added
