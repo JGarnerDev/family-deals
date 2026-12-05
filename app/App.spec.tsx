@@ -4,7 +4,7 @@ import { createMemoryRouter, RouterProvider } from "react-router";
 import { expect, test } from "vitest";
 import { DealsContext } from "./context";
 import type { Deals } from "./lib/deals";
-import { routes } from "./routes";
+import { routes, tabOf } from "./routes";
 
 // The screens, rendered with the committed deals.json as the phone would get it.
 const deals = JSON.parse(
@@ -42,4 +42,10 @@ test("an unknown deal says so", () => {
 test("Compare and Setup render", () => {
   expect(render("/compare")).toContain("Cheapest at");
   expect(render("/setup")).toContain("Costco membership");
+});
+
+test("the Setup gear lights no tab", () => {
+  expect(tabOf("/setup")).toBeNull();
+  expect(tabOf("/compare")).toBe("/compare");
+  expect(tabOf("/deal/x")).toBe("/");
 });
