@@ -6,6 +6,7 @@ An index: one line per open item, each linking its notes in `tasks/`. Claude rem
 
 ## Open
 
+- [ ] Become a React Native app on jeff-ui-native, after Laura and Joe have the current one: [`jeff-ui-project`](../jeff-ui-project/tasks/phone-apps-native.md)
 - [ ] Build in phases P1-P4, P2 next, due date 2026-12-25 so P1-P2 first: [`tasks/plan/TODO.md`](tasks/plan/TODO.md)
 
 ## Backlog
