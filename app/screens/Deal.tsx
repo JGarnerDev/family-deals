@@ -12,7 +12,7 @@ import {
   savingPct,
   sizesText,
   title,
-} from "../lib/deals";
+} from "../../phone/src/core/lib/deals";
 import { FlagBadges } from "./parts";
 
 const FLAG_HELP: Record<Flag, string> = {

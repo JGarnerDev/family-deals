@@ -7,3 +7,6 @@ node_modules/
 dist/
 data/raw/
 .pytest_cache/
+phone/.expo/
+phone/dist/
+phone/vendor/

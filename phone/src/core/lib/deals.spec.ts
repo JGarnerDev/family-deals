@@ -1,6 +1,7 @@
 import { expect, test } from "vitest";
 import {
   agoText,
+  asDeals,
   byBrand,
   centsText,
   isStale,
@@ -109,4 +110,14 @@ test("byBrand ranks each brand's stores by their cheapest exact-count pack", () 
     { id: "maxi", name: "Maxi", cents: 22, offerId: "m2" },
   ]);
   expect(rows[1]!.stores.map((s) => s.offerId)).toEqual(["h1"]);
+});
+
+test("asDeals takes a deals.json and rejects anything else", () => {
+  const d = { updated_at: "2026-12-15T10:00:00Z", due_date: "2026-12-25", stores: {}, offers: [] };
+  expect(asDeals(d)).toBe(d);
+  expect(asDeals(null)).toBeNull();
+  expect(asDeals("x")).toBeNull();
+  expect(asDeals({ ...d, offers: undefined })).toBeNull();
+  expect(asDeals({ ...d, stores: null })).toBeNull();
+  expect(asDeals({ ...d, updated_at: 3 })).toBeNull();
 });

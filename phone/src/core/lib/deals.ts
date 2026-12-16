@@ -43,13 +43,25 @@ export interface Deals {
 
 export type Loaded = { ok: true; deals: Deals } | { ok: false; error: string };
 
+/** A deals.json as read (fetched or a saved copy), or null when it isn't one. */
+export function asDeals(v: unknown): Deals | null {
+  if (!v || typeof v !== "object") return null;
+  const d = v as Partial<Deals>;
+  const ok =
+    typeof d.updated_at === "string" &&
+    Array.isArray(d.offers) &&
+    d.stores !== null &&
+    typeof d.stores === "object";
+  return ok ? (d as Deals) : null;
+}
+
 /** Never rejects: a failed fetch comes back as `{ ok: false }` for the screen to show. */
 export async function loadDeals(url: string): Promise<Loaded> {
   try {
     const r = await fetch(url, { cache: "no-cache" });
     if (!r.ok) return { ok: false, error: `deals.json: HTTP ${r.status}` };
-    const deals = (await r.json()) as Deals;
-    if (!Array.isArray(deals.offers)) return { ok: false, error: "deals.json has no offers" };
+    const deals = asDeals(await r.json());
+    if (!deals) return { ok: false, error: "deals.json has no offers" };
     return { ok: true, deals };
   } catch (e) {
     return { ok: false, error: e instanceof Error ? e.message : String(e) };

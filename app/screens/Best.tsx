@@ -12,8 +12,8 @@ import {
   sizesText,
   title,
   untilText,
-} from "../lib/deals";
-import { filtersOf } from "../lib/setup";
+} from "../../phone/src/core/lib/deals";
+import { filtersOf } from "../../phone/src/core/lib/setup";
 import { FlagBadges, SizeTabs, StaleNotice } from "./parts";
 
 const FIRST = 20;

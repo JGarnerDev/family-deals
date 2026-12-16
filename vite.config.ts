@@ -51,7 +51,7 @@ export default defineConfig(({ command }) => ({
   build: { outDir: "../dist", emptyOutDir: true },
   test: {
     root: ".",
-    include: ["app/**/*.spec.{ts,tsx}"],
+    include: ["app/**/*.spec.{ts,tsx}", "phone/src/**/*.spec.ts"],
     environment: "node",
   },
 }));

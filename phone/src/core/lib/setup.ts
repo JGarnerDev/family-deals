@@ -1,5 +1,5 @@
-// The phone's own setup (due date, size, brands, Costco), kept in localStorage.
-// Read with useSyncExternalStore: `useSetup()` in `app/setup-hook.ts`.
+// The phone's own setup (due date, size, brands, Costco): its shape and how a stored copy is read.
+// Each app keeps it in its own store (the web app's `app/setupStore.ts`, the phone's `useSetup`).
 
 import { SIZES, type Filters, type Size, suggestSizes } from "./deals";
 
@@ -17,9 +17,16 @@ export const DEFAULT_SETUP: Setup = {
   costco: "unknown",
 };
 
-const KEY = "family-deals.setup.v1";
+export const SETUP_KEY = "family-deals.setup.v1";
 const COSTCO = ["yes", "no", "unknown"] as const;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** A real calendar day written YYYY-MM-DD ("2026-02-31" is not one). */
+export function isDay(text: string): boolean {
+  if (!DATE.test(text)) return false;
+  const d = new Date(`${text}T00:00:00Z`);
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === text;
+}
 
 /** A stored setup, field by field; anything missing or malformed falls back to the default. */
 export function parseSetup(raw: string | null): Setup {
@@ -31,8 +38,7 @@ export function parseSetup(raw: string | null): Setup {
     return DEFAULT_SETUP;
   }
   return {
-    dueDate:
-      typeof d.dueDate === "string" && DATE.test(d.dueDate) ? d.dueDate : DEFAULT_SETUP.dueDate,
+    dueDate: typeof d.dueDate === "string" && isDay(d.dueDate) ? d.dueDate : DEFAULT_SETUP.dueDate,
     size:
       d.size === "auto" || (SIZES as readonly unknown[]).includes(d.size)
         ? (d.size as Setup["size"])
@@ -54,55 +60,4 @@ export function sizesFor(setup: Setup, today: string): Size[] {
 
 export function filtersOf(setup: Setup): Filters {
   return { brands: setup.brands, costco: setup.costco };
-}
-
-// The store. Private windows and blocked storage throw; the app still works for the session.
-
-const listeners = new Set<() => void>();
-let cachedRaw: string | null | undefined;
-let cached: Setup = DEFAULT_SETUP;
-
-function readRaw(): string | null {
-  try {
-    return localStorage.getItem(KEY);
-  } catch {
-    return null;
-  }
-}
-
-export function getSetup(): Setup {
-  const raw = readRaw();
-  if (raw !== cachedRaw) {
-    cachedRaw = raw;
-    cached = parseSetup(raw);
-  }
-  return cached;
-}
-
-export function getServerSetup(): Setup {
-  return DEFAULT_SETUP;
-}
-
-export function saveSetup(next: Setup): void {
-  const raw = JSON.stringify(next);
-  try {
-    localStorage.setItem(KEY, raw);
-  } catch {
-    // Not saved, but kept for this session.
-  }
-  cachedRaw = readRaw(); // what getSetup will compare against, saved or not
-  cached = next;
-  for (const l of listeners) l();
-}
-
-export function subscribeSetup(listener: () => void): () => void {
-  listeners.add(listener);
-  const onStorage = (e: StorageEvent) => {
-    if (e.key === KEY) listener();
-  };
-  window.addEventListener("storage", onStorage);
-  return () => {
-    listeners.delete(listener);
-    window.removeEventListener("storage", onStorage);
-  };
 }

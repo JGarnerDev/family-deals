@@ -1,7 +1,7 @@
 import { AppShell, Icon, IconButton, PageHeader, Row, Tabs, Text } from "jeff-ui";
 import { Outlet, type RouteObject, useLocation, useNavigate } from "react-router";
 import { useDeals } from "./context";
-import { agoText } from "./lib/deals";
+import { agoText } from "../phone/src/core/lib/deals";
 import { Best } from "./screens/Best";
 import { Compare } from "./screens/Compare";
 import { Deal } from "./screens/Deal";

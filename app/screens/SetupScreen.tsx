@@ -1,7 +1,8 @@
 import { Card, Chip, Column, Field, RadioGroup, Row, Text, TextInput } from "jeff-ui";
 import { useDeals, useSetup } from "../context";
-import { brandsIn, type Size, sizeLabel, suggestSizes } from "../lib/deals";
-import { saveSetup, type Setup } from "../lib/setup";
+import { brandsIn, type Size, sizeLabel, suggestSizes } from "../../phone/src/core/lib/deals";
+import type { Setup } from "../../phone/src/core/lib/setup";
+import { saveSetup } from "../setupStore";
 
 const PICKABLE: Size[] = ["N", "1", "2", "3", "4"];
 

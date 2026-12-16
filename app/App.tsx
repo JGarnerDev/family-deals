@@ -2,7 +2,7 @@ import { EmptyState, Spinner } from "jeff-ui";
 import { Suspense, use, useState } from "react";
 import { createHashRouter, RouterProvider } from "react-router";
 import { DealsContext, type DealsValue, todayIso } from "./context";
-import { type Loaded, loadDeals } from "./lib/deals";
+import { type Loaded, loadDeals } from "../phone/src/core/lib/deals";
 import { routes } from "./routes";
 
 const DEALS_URL = `${import.meta.env.BASE_URL}data/deals.json`;

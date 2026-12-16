@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Family Deals",
+    "slug": "family-deals",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#121519",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "dev.jgarner.familydeals"
+    },
+    "android": {
+      "package": "dev.jgarner.familydeals",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "monochromeImage": "./assets/monochrome-icon.png",
+        "backgroundColor": "#121519"
+      },
+      "softwareKeyboardLayoutMode": "resize",
+      "versionCode": 1
+    },
+    "experiments": {
+      "reactCompiler": true,
+      "tsconfigPaths": false
+    },
+    "plugins": [
+      "expo-status-bar",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "backgroundColor": "#121519"
+        }
+      ]
+    ],
+    "owner": "jgarnerdev",
+    "extra": {
+      "eas": {
+        "projectId": "be5db076-c61e-4106-a00a-d19443204830"
+      }
+    }
+  }
+}

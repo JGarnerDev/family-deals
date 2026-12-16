@@ -1,7 +1,8 @@
 import { createContext, use, useSyncExternalStore } from "react";
 import { useSearchParams } from "react-router";
-import type { Deals, Size } from "./lib/deals";
-import { getServerSetup, getSetup, type Setup, sizesFor, subscribeSetup } from "./lib/setup";
+import type { Deals, Size } from "../phone/src/core/lib/deals";
+import { type Setup, sizesFor } from "../phone/src/core/lib/setup";
+import { getServerSetup, getSetup, subscribeSetup } from "./setupStore";
 
 export interface DealsValue {
   deals: Deals;

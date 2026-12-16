@@ -1,0 +1,12 @@
+# What Expo's cloud build leaves out: .gitignore, minus phone/vendor/ (the jeff-ui-native snapshot).
+.venv/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+.run/
+node_modules/
+dist/
+data/raw/
+.pytest_cache/
+phone/.expo/
+phone/dist/

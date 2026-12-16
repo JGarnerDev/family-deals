@@ -1,6 +1,13 @@
 import { Badge, Notice, Row, Tabs } from "jeff-ui";
 import { useDeals, useSize } from "../context";
-import { type Flag, isStale, type Offer, type Size, sizeLabel, STALE_DAYS } from "../lib/deals";
+import {
+  type Flag,
+  isStale,
+  type Offer,
+  type Size,
+  sizeLabel,
+  STALE_DAYS,
+} from "../../phone/src/core/lib/deals";
 
 /** The setup's sizes as segmented tabs; nothing when there is only one. */
 export function SizeTabs() {

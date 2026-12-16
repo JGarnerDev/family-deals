@@ -3,7 +3,7 @@ import { renderToString } from "react-dom/server";
 import { createMemoryRouter, RouterProvider } from "react-router";
 import { expect, test } from "vitest";
 import { DealsContext } from "./context";
-import type { Deals } from "./lib/deals";
+import type { Deals } from "../phone/src/core/lib/deals";
 import { routes, tabOf } from "./routes";
 
 // The screens, rendered with the committed deals.json as the phone would get it.

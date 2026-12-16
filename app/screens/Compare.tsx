@@ -1,8 +1,8 @@
 import { Column, EmptyState, Table, Text } from "jeff-ui";
 import { useNavigate } from "react-router";
 import { useDeals, useSetup, useSize } from "../context";
-import { type BrandRow, byBrand, offersFor, sizeLabel } from "../lib/deals";
-import { filtersOf } from "../lib/setup";
+import { type BrandRow, byBrand, offersFor, sizeLabel } from "../../phone/src/core/lib/deals";
+import { filtersOf } from "../../phone/src/core/lib/setup";
 import { SizeTabs, StaleNotice } from "./parts";
 
 function cents(c: number): string {
