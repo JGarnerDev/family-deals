@@ -4,6 +4,9 @@ id: pharmaprix
 name: Pharmaprix
 channels: [store]
 flipp_names: [Pharmaprix, Shoppers Drug Mart]
+near: 3861 Boulevard Saint-Laurent
+lat: 45.5163
+lon: -73.5769
 website: https://www1.pharmaprix.ca
 added: 2026-11-29
 ---

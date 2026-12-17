@@ -11,8 +11,8 @@ updated: 2026-11-30
 Plan: [`PLAN.md`](PLAN.md). Wireframes: [`wireframes.html`](wireframes.html).
 
 - [x] P1 Diaper data: profile, store notes, Flipp fetch, parser, `deals best`, fixture tests
-- [ ] Store coordinates (nearest branch to Sherbrooke metro) for the distance column
-- [ ] Check Walmart and Amazon free-shipping thresholds ($35 from memory)
+- [x] Store coordinates (nearest branch to Sherbrooke metro) for the distance column: done 2026-12-17 from OpenStreetMap; pharmacies and grocers 0.4-1.4 km, Costco 3.8 km, Walmart 6.4 km
+- [ ] Check Walmart and Amazon free-shipping thresholds: Walmart confirmed $35 (2026-12-17); Amazon.ca's page was down, $35 still unconfirmed
 - [ ] Hand-enter Costco and Amazon prices in `prices/regular.csv`
 - [x] P2 App v1: four screens, PWA and `npm run deploy` built; live at <https://jgarnerdev.github.io/family-deals/>; installing on their phones moved to the Christmas handoff (`../gift-handoff.md`, 2026-12-17)
 - [ ] P3 GitHub Action daily refresh of `deals.json`, stale warning in app

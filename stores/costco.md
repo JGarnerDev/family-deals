@@ -5,6 +5,9 @@ name: Costco
 channels: [store, online]
 flipp_names: [Costco]
 members_only: true
+near: 300 Rue Bridge (Pointe-Saint-Charles)
+lat: 45.486
+lon: -73.5527
 website: https://www.costco.ca
 added: 2026-11-29
 ---
